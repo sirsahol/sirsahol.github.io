@@ -1,7 +1,7 @@
 {
   "version": 1,
   "project": "sirsahol.github.io",
-  "generated_at": "2026-12-06T19:32:52+00:00",
+  "generated_at": "2026-12-06T20:22:17+00:00",
   "assets": {
     "chapters/edge-ml-dark-640.webp": {
       "sha256": "aa4509693189dc639a02971b46d156bdd03a4655e4dd2dd3977c231293c84f24",
@@ -255,16 +255,21 @@
       "note": "Back-filled during provenance audit. Not produced by Cloud Image Pipeline; dark/light are independent renders (see drift_report)."
     },
     "operator-clay-3d-640.webp": {
-      "sha256": "5485381f071bc9ba21a360b71d90a87260d8660209ab4108f7289dea4a44f7ce",
-      "engine": "external:generate_image",
-      "model": "unknown (generated before provenance ledger existed)",
-      "recipe_id": null,
-      "job_id": null,
+      "sha256": "eb7dd15b5cfb001ae0aa0de5cd0c8bde3b5041207062451be6640bb6352e7f71",
+      "bytes": 32694,
+      "width": 640,
+      "height": 358,
+      "engine": "gemini",
+      "model": "gemini-3.1-flash-lite-image",
+      "recipe_id": "clay-3d",
+      "job_id": "job-b90b38db",
+      "group_id": "operator-clay-3d",
       "family": "responsive",
+      "variant_of": "operator-clay-3d.webp",
       "anchor_path": "operator-clay-3d.webp",
-      "anchor_sha256": "551ae2f27403f55c9ba8ed16f24fe44c85c58bc5d9199ecebe1720a79754ee96",
-      "prompt_sha256": null,
-      "note": "Back-filled during provenance audit. Not produced by Cloud Image Pipeline; dark/light are independent renders (see drift_report)."
+      "anchor_sha256": "f9d6e8a4aaf631568e477270ddaf812796ed89a9adc9cac81f45e3f6730ecf64",
+      "prompt_sha256": "bd6613ec115b5f473f642e1d81eeb5dbe8251c3300ec84e77d21f1485f4db445",
+      "note": "Pure LANCZOS resize of operator-clay-3d.webp (job-b90b38db)."
     },
     "operator-clay-3d-dark-640.webp": {
       "sha256": "f13d3470b4c2c1908292365cd94f8cb08e134fbe9047200a5cea4b7272cd93f9",
@@ -296,21 +301,25 @@
       "family": "theme",
       "variant_of": "operator-clay-3d.webp",
       "anchor_path": "operator-clay-3d.webp",
-      "anchor_sha256": "551ae2f27403f55c9ba8ed16f24fe44c85c58bc5d9199ecebe1720a79754ee96",
+      "anchor_sha256": "f9d6e8a4aaf631568e477270ddaf812796ed89a9adc9cac81f45e3f6730ecf64",
       "prompt_sha256": "640627331b5c090567043cb54c7949f1eb450281570acff4679bba0e3fd4619b",
       "note": "Derived via CIP img2img (job-3935d25d) from operator-clay-3d.webp."
     },
     "operator-clay-3d.webp": {
-      "sha256": "551ae2f27403f55c9ba8ed16f24fe44c85c58bc5d9199ecebe1720a79754ee96",
-      "engine": "external:generate_image",
-      "model": "unknown (generated before provenance ledger existed)",
-      "recipe_id": null,
-      "job_id": null,
+      "sha256": "f9d6e8a4aaf631568e477270ddaf812796ed89a9adc9cac81f45e3f6730ecf64",
+      "bytes": 60734,
+      "width": 1200,
+      "height": 670,
+      "engine": "gemini",
+      "model": "gemini-3.1-flash-lite-image",
+      "recipe_id": "clay-3d",
+      "job_id": "job-b90b38db",
+      "group_id": "operator-clay-3d",
       "family": "master",
       "anchor_path": null,
       "anchor_sha256": null,
-      "prompt_sha256": null,
-      "note": "Back-filled during provenance audit. Not produced by Cloud Image Pipeline; dark/light are independent renders (see drift_report)."
+      "prompt_sha256": "bd6613ec115b5f473f642e1d81eeb5dbe8251c3300ec84e77d21f1485f4db445",
+      "note": "Regenerated via CIP img2img (job-b90b38db) in-place without corner studio softboxes."
     }
   }
 }
