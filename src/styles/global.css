@@ -2,7 +2,32 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
-/* Self-Hosted Fonts (Zero external network dependencies / zero CDN references) */
+/* ============================================================
+   EDITORIAL WARMTH DESIGN SYSTEM
+   Warm "paper & ink" palette, Fraunces display serif, Inter body,
+   JetBrains Mono reserved for code/inline only.
+   ============================================================ */
+
+/* Display serif — Fraunces Variable (self-hosted, optical-size + weight axes) */
+@font-face {
+  font-family: 'Fraunces Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('/fonts/fraunces-latin-full-normal.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Fraunces Variable';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('/fonts/fraunces-latin-full-italic.woff2') format('woff2-variations');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Self-Hosted Body/Mono Fonts (unchanged, zero external network) */
 @font-face {
   font-family: 'Inter Variable';
   font-style: normal;
@@ -11,7 +36,6 @@
   src: url('/fonts/inter-latin-wght-normal.woff2') format('woff2-variations');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-
 @font-face {
   font-family: 'Inter Variable';
   font-style: italic;
@@ -20,7 +44,6 @@
   src: url('/fonts/inter-latin-wght-italic.woff2') format('woff2-variations');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-
 @font-face {
   font-family: 'JetBrains Mono Variable';
   font-style: normal;
@@ -30,76 +53,181 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
-@font-face {
-  font-family: 'JetBrains Mono Variable';
-  font-style: italic;
-  font-display: swap;
-  font-weight: 100 800;
-  src: url('/fonts/jetbrains-mono-latin-wght-italic.woff2') format('woff2-variations');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+/* Warm palette remap — overrides Tailwind's neutral (zinc) + accent (sky)
+   scales with warm paper/ink tones so all existing markup inherits warmth. */
+@theme {
+  --font-serif: 'Fraunces Variable', ui-serif, Georgia, serif;
+  --font-sans: 'Inter Variable', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, "SF Mono", "Cascadia Code", monospace;
+
+  /* Warm neutral scale (lightest paper -> darkest ink) */
+  --color-zinc-50: #faf6ee;
+  --color-zinc-100: #f3ecdf;
+  --color-zinc-200: #e6dcc9;
+  --color-zinc-300: #d2c5ad;
+  --color-zinc-400: #ab9d80;
+  --color-zinc-500: #6f6450;
+  --color-zinc-600: #675c49;
+  --color-zinc-700: #4d4436;
+  --color-zinc-800: #322c24;
+  --color-zinc-900: #211d18;
+  --color-zinc-950: #14110d;
+
+  /* Warm ink-blue accent (replaces cool sky) */
+  --color-sky-300: #bcd5ec;
+  --color-sky-400: #a3c3e2;
+  --color-sky-500: #4f80aa;
+  --color-sky-600: #2f6289;
+  --color-sky-700: #264e6c;
+  --color-sky-800: #1f3f57;
+
+  /* Softened, warmer emerald for availability states */
+  --color-emerald-300: #a9d4b6;
+  --color-emerald-400: #7cbb90;
+  --color-emerald-500: #4f9d6a;
+  --color-emerald-600: #3c8256;
+  --color-emerald-700: #2f6844;
+}
+
+/* Semantic tokens */
+:root {
+  --paper: #faf6ee;
+  --paper-raised: #fffdf8;
+  --paper-sunken: #f2ebdd;
+  --ink: #1f1b16;
+  --ink-soft: #57503f;
+  --ink-faint: #6f6450;
+  --line: #e3d9c7;
+  --line-strong: #cfc2a9;
+  --accent: #2f6289;
+  --accent-soft: #e7eef4;
+}
+
+html.dark {
+  --paper: #14110d;
+  --paper-raised: #1e1a14;
+  --paper-sunken: #0e0b08;
+  --ink: #efe9df;
+  --ink-soft: #c6bcab;
+  --ink-faint: #a79d8b;
+  --line: #2e2820;
+  --line-strong: #40382c;
+  --accent: #a3c3e2;
+  --accent-soft: #1b2a36;
+
+  /* Muted-text scales need to be lighter on dark paper to hold WCAG AA */
+  --color-zinc-500: #a59b88;
+  --color-zinc-400: #b7ad9a;
+  --color-zinc-600: #8f856f;
 }
 
 @layer base {
   body {
-    background-color: #ffffff;
-    color: #18181b;
-    font-family: 'Inter Variable', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    font-size: 1.125rem; /* Scaled up 2 levels */
+    background-color: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     min-height: 100vh;
     margin: 0;
-    line-height: 1.65;
-    transition: background-color 0.15s ease, color 0.15s ease;
+    line-height: 1.7;
+    transition: background-color 0.2s ease, color 0.2s ease;
   }
 
-  html.dark body {
-    background-color: #09090b;
-    color: #f4f4f5;
+  h1, h2, h3 {
+    font-family: var(--font-serif);
+    font-optical-sizing: auto;
+    letter-spacing: -0.015em;
   }
 
   code, pre, .font-mono {
-    font-family: 'JetBrains Mono Variable', ui-monospace, "SF Mono", "Cascadia Code", monospace;
+    font-family: var(--font-mono);
+  }
+
+  ::selection {
+    background-color: rgba(47, 98, 137, 0.16);
+    color: inherit;
   }
 }
 
-/* Documentation Long-Form Prose Styling (Scaled Up 2 Levels) */
-.prose-doc {
-  color: #3f3f46;
-  font-size: 1.125rem;
-  line-height: 1.75;
+/* Display serif utility (for eyebrow-free editorial headings) */
+.font-display {
+  font-family: var(--font-serif);
+  font-optical-sizing: auto;
+  letter-spacing: -0.02em;
 }
 
-html.dark .prose-doc {
-  color: #d4d4d8;
+/* Editorial eyebrow label — serif small-caps feel, no mono */
+.eyebrow {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 0.95rem;
+  letter-spacing: 0.01em;
+  color: var(--accent);
+}
+
+/* Hairline editorial rule */
+.rule {
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+/* CSS-only scroll reveal (tier-0). Enabled via IntersectionObserver in layout. */
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.6s cubic-bezier(0.22, 1, 0.36, 1), transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity, transform;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/* ============================================================
+   Documentation Long-Form Prose Styling (editorial retune)
+   ============================================================ */
+.prose-doc {
+  color: var(--ink-soft);
+  font-size: 1.125rem;
+  line-height: 1.78;
 }
 
 .prose-doc h2 {
-  color: #09090b;
-  font-size: 1.75rem; /* Scaled up from 1.25rem */
-  font-weight: 700;
+  font-family: var(--font-serif);
+  color: var(--ink);
+  font-size: 1.9rem;
+  font-weight: 600;
+  font-optical-sizing: auto;
   letter-spacing: -0.02em;
-  margin-top: 2.5rem;
-  margin-bottom: 1rem;
+  margin-top: 3rem;
+  margin-bottom: 1.1rem;
   padding-bottom: 0.75rem;
-  border-bottom: 1px solid #e4e4e7;
-}
-
-html.dark .prose-doc h2 {
-  color: #f4f4f5;
-  border-bottom-color: #27272a;
+  border-bottom: 1px solid var(--line);
 }
 
 .prose-doc h3 {
-  color: #09090b;
-  font-size: 1.4rem; /* Scaled up from 1.05rem */
+  font-family: var(--font-serif);
+  color: var(--ink);
+  font-size: 1.45rem;
   font-weight: 600;
-  margin-top: 2rem;
+  margin-top: 2.2rem;
   margin-bottom: 0.75rem;
-}
-
-html.dark .prose-doc h3 {
-  color: #f4f4f5;
 }
 
 .prose-doc p {
@@ -117,71 +245,55 @@ html.dark .prose-doc h3 {
 }
 
 .prose-doc strong {
-  color: #09090b;
+  color: var(--ink);
   font-weight: 600;
 }
 
-html.dark .prose-doc strong {
-  color: #f4f4f5;
-}
-
 .prose-doc a {
-  color: #0284c7;
+  color: var(--accent);
   text-decoration: underline;
   text-underline-offset: 4px;
-  text-decoration-color: rgba(2, 132, 199, 0.4);
+  text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent);
   transition: color 0.15s ease;
 }
-
-html.dark .prose-doc a {
-  color: #38bdf8;
-  text-decoration-color: rgba(56, 189, 248, 0.4);
+.prose-doc a:hover {
+  text-decoration-color: var(--accent);
 }
 
 .prose-doc code {
-  font-size: 0.95em;
+  font-size: 0.9em;
   padding: 0.2em 0.45em;
-  background-color: #f4f4f5;
-  color: #09090b;
+  background-color: var(--paper-sunken);
+  color: var(--ink);
   border-radius: 4px;
-  border: 1px solid #e4e4e7;
-}
-
-html.dark .prose-doc code {
-  background-color: #18181b;
-  color: #f4f4f5;
-  border-color: #27272a;
+  border: 1px solid var(--line);
 }
 
 .prose-doc pre {
   margin-top: 1.5rem;
   margin-bottom: 1.5rem;
   padding: 1.25rem 1.5rem;
-  background-color: #18181b;
-  color: #f4f4f5;
+  background-color: #211d18;
+  color: #efe9df;
   border-radius: 8px;
   overflow-x: auto;
   font-size: 0.95rem;
   line-height: 1.6;
 }
-
 html.dark .prose-doc pre {
-  background-color: #121214;
-  border: 1px solid #27272a;
+  background-color: #0e0b08;
+  border: 1px solid var(--line);
 }
 
 .prose-doc blockquote {
-  border-left: 4px solid #0284c7;
+  border-left: 3px solid var(--accent);
   padding-left: 1.25rem;
   margin-top: 1.5rem;
   margin-bottom: 1.5rem;
-  color: #52525b;
+  color: var(--ink-soft);
   font-style: italic;
-}
-
-html.dark .prose-doc blockquote {
-  border-left-color: #38bdf8;
-  color: #a1a1aa;
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
 }
 
 .prose-doc table {
@@ -195,23 +307,13 @@ html.dark .prose-doc blockquote {
 .prose-doc th {
   text-align: left;
   padding: 0.75rem 1rem;
-  background-color: #f4f4f5;
-  color: #09090b;
+  background-color: var(--paper-sunken);
+  color: var(--ink);
   font-weight: 600;
-  border-bottom: 2px solid #e4e4e7;
-}
-
-html.dark .prose-doc th {
-  background-color: #18181b;
-  color: #f4f4f5;
-  border-bottom-color: #27272a;
+  border-bottom: 2px solid var(--line-strong);
 }
 
 .prose-doc td {
   padding: 0.75rem 1rem;
-  border-bottom: 1px solid #e4e4e7;
-}
-
-html.dark .prose-doc td {
-  border-bottom-color: #27272a;
+  border-bottom: 1px solid var(--line);
 }

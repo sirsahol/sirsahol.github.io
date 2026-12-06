@@ -13,6 +13,7 @@ const {
 } = Astro.props;
 
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site || "https://sirsahol.github.io");
+const path = Astro.url.pathname;
 ---
 
 <!doctype html>
@@ -23,6 +24,9 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site || "https://sirsahol
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
+
+    <!-- Preload display serif (self-hosted) -->
+    <link rel="preload" href="/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin />
 
     <!-- Anti-FOUC Theme Script -->
     <script is:inline>
@@ -71,40 +75,88 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site || "https://sirsahol
       }
     </script>
   </head>
-  <body class="flex flex-col min-h-screen selection:bg-sky-500/20 selection:text-sky-600 dark:selection:text-sky-300">
+  <body class="flex flex-col min-h-screen">
     <!-- Edge-to-Edge Navigation Header -->
-    <header class="border-b border-zinc-200 dark:border-zinc-800 bg-white/95 dark:bg-zinc-950/95 backdrop-blur-md sticky top-0 z-50 transition-colors">
+    <header class="border-b sticky top-0 z-50 transition-colors" style="border-color: var(--line); background-color: color-mix(in srgb, var(--paper) 92%, transparent); backdrop-filter: blur(10px);">
       <div class="w-full px-6 sm:px-10 lg:px-16 xl:px-20 h-16 sm:h-20 flex items-center justify-between">
-        <a href="/" class="text-lg sm:text-2xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100 hover:text-sky-600 dark:hover:text-sky-400 transition-colors">
+        <a href="/" class="font-display text-lg sm:text-2xl font-semibold tracking-tight transition-colors hover:opacity-70" style="color: var(--ink);">
           Saheed Olaide
         </a>
 
-        <nav class="flex items-center gap-6 sm:gap-8 text-sm sm:text-base font-medium text-zinc-600 dark:text-zinc-400">
-          <a href="/systems" class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">Systems & Architecture</a>
-          <a href="/#topology" class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">Topology</a>
+        <!-- Desktop nav -->
+        <nav class="hidden md:flex items-center gap-7 lg:gap-8 text-sm lg:text-base font-medium" style="color: var(--ink-soft);">
+          <a href="/systems" class="transition-colors hover:opacity-100 opacity-80" style="color: inherit;">Systems</a>
+          <a href="/#topology" class="transition-colors hover:opacity-100 opacity-80" style="color: inherit;">Topology</a>
+          <a href="/meet" class="transition-colors hover:opacity-100 opacity-80" style="color: inherit;">Briefing</a>
 
-          <div class="hidden sm:flex items-center gap-5 pl-5 border-l border-zinc-200 dark:border-zinc-800 text-xs sm:text-sm font-mono">
-            <a href="https://github.com/sirsahol" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">GitHub ↗</a>
-            <a href="https://huggingface.co/SirSahOl" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">Hugging Face ↗</a>
-            <a href="https://www.linkedin.com/in/zahyd/" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">LinkedIn ↗</a>
+          <div class="flex items-center gap-5 pl-6 border-l text-xs lg:text-sm" style="border-color: var(--line); color: var(--ink-faint);">
+            <a href="https://github.com/sirsahol" target="_blank" rel="noopener noreferrer" class="transition-colors hover:opacity-100 opacity-70">GitHub ↗</a>
+            <a href="https://huggingface.co/SirSahOl" target="_blank" rel="noopener noreferrer" class="transition-colors hover:opacity-100 opacity-70">Hugging Face ↗</a>
+            <a href="https://www.linkedin.com/in/zahyd/" target="_blank" rel="noopener noreferrer" class="transition-colors hover:opacity-100 opacity-70">LinkedIn ↗</a>
           </div>
 
-          <!-- Theme Toggle Button -->
-          <button 
-            id="theme-toggle" 
-            type="button" 
-            aria-label="Toggle theme" 
-            class="p-2 rounded-lg border border-zinc-200 dark:border-zinc-800 text-zinc-500 hover:text-zinc-900 dark:hover:text-zinc-100 hover:bg-zinc-100 dark:hover:bg-zinc-900 transition-colors"
+          <button
+            id="theme-toggle"
+            type="button"
+            aria-label="Toggle theme"
+            class="p-2 rounded-lg border transition-colors hover:opacity-70"
+            style="border-color: var(--line); color: var(--ink-soft);"
           >
-            <!-- Sun icon (shows in dark mode) -->
             <svg id="sun-icon" class="w-5 h-5 hidden dark:block" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
               <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
             </svg>
-            <!-- Moon icon (shows in light mode) -->
             <svg id="moon-icon" class="w-5 h-5 block dark:hidden" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
               <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
             </svg>
           </button>
+        </nav>
+
+        <!-- Mobile controls -->
+        <div class="flex md:hidden items-center gap-2">
+          <button
+            id="theme-toggle-mobile"
+            type="button"
+            aria-label="Toggle theme"
+            class="p-2 rounded-lg border transition-colors"
+            style="border-color: var(--line); color: var(--ink-soft);"
+          >
+            <svg class="w-5 h-5 hidden dark:block" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+            </svg>
+            <svg class="w-5 h-5 block dark:hidden" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+            </svg>
+          </button>
+          <button
+            id="nav-toggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            class="p-2 rounded-lg border transition-colors"
+            style="border-color: var(--line); color: var(--ink);"
+          >
+            <svg id="nav-open-icon" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5" />
+            </svg>
+            <svg id="nav-close-icon" class="w-5 h-5 hidden" fill="none" viewBox="0 0 24 24" stroke-width="1.75" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile nav drawer -->
+      <div id="mobile-nav" class="md:hidden hidden border-t" style="border-color: var(--line); background-color: var(--paper);">
+        <nav class="px-6 py-5 flex flex-col gap-1 text-base" style="color: var(--ink);">
+          <a href="/systems" class="py-2.5 border-b transition-colors hover:opacity-70" style="border-color: var(--line);">Systems &amp; Architecture</a>
+          <a href="/#topology" class="py-2.5 border-b transition-colors hover:opacity-70" style="border-color: var(--line);">Topology</a>
+          <a href="/meet" class="py-2.5 border-b transition-colors hover:opacity-70" style="border-color: var(--line);">Book a Briefing</a>
+          <div class="flex items-center gap-5 pt-3 text-sm" style="color: var(--ink-faint);">
+            <a href="https://github.com/sirsahol" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://huggingface.co/SirSahOl" target="_blank" rel="noopener noreferrer">Hugging Face ↗</a>
+            <a href="https://www.linkedin.com/in/zahyd/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </div>
         </nav>
       </div>
     </header>
@@ -114,40 +166,82 @@ const canonicalUrl = new URL(Astro.url.pathname, Astro.site || "https://sirsahol
       <slot />
     </main>
 
-    <!-- Edge-to-Edge Clean Footer with Safe Area Clearance for Action Dock -->
-    <footer class="border-t border-zinc-200 dark:border-zinc-800 bg-zinc-50 dark:bg-zinc-950 pt-10 sm:pt-14 pb-28 sm:pb-32 text-sm text-zinc-500">
+    <!-- Clean Footer with Safe Area Clearance for Action Dock -->
+    <footer class="border-t pt-10 sm:pt-14 pb-28 sm:pb-32 text-sm" style="border-color: var(--line); background-color: var(--paper-sunken); color: var(--ink-faint);">
       <div class="w-full px-6 sm:px-10 lg:px-16 xl:px-20 flex flex-col md:flex-row items-center justify-between gap-6 md:pr-80 lg:pr-96">
         <div class="text-center md:text-left">
-          <span class="font-semibold text-zinc-700 dark:text-zinc-300">Saheed Olaide</span>
+          <span class="font-display font-semibold" style="color: var(--ink-soft);">Saheed Olaide</span>
           <span class="mx-2">•</span>
-          <span>Principal Systems Architect & Technical Operator</span>
+          <span>Principal Systems Architect &amp; Technical Operator</span>
         </div>
 
-        <div class="flex flex-wrap items-center justify-center gap-6 font-mono text-xs sm:text-sm">
-          <a href="https://github.com/sirsahol" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">GitHub ↗</a>
-          <a href="https://huggingface.co/SirSahOl" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">Hugging Face ↗</a>
-          <a href="https://www.linkedin.com/in/zahyd/" target="_blank" rel="noopener noreferrer" class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">LinkedIn ↗</a>
-          <a href="/llms.txt" class="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">llms.txt</a>
+        <div class="flex flex-wrap items-center justify-center gap-6 text-xs sm:text-sm">
+          <a href="https://github.com/sirsahol" target="_blank" rel="noopener noreferrer" class="transition-colors hover:opacity-70">GitHub ↗</a>
+          <a href="https://huggingface.co/SirSahOl" target="_blank" rel="noopener noreferrer" class="transition-colors hover:opacity-70">Hugging Face ↗</a>
+          <a href="https://www.linkedin.com/in/zahyd/" target="_blank" rel="noopener noreferrer" class="transition-colors hover:opacity-70">LinkedIn ↗</a>
+          <a href="/llms.txt" class="transition-colors hover:opacity-70">llms.txt</a>
         </div>
       </div>
     </footer>
 
     <!-- Theme Toggle Handler -->
     <script is:inline>
-      const btn = document.getElementById("theme-toggle");
-      if (btn) {
-        btn.addEventListener("click", () => {
-          const isDark = document.documentElement.classList.contains("dark");
-          const next = isDark ? "light" : "dark";
-          if (next === "dark") {
-            document.documentElement.classList.add("dark");
-            document.documentElement.setAttribute("data-theme", "dark");
-          } else {
-            document.documentElement.classList.remove("dark");
-            document.documentElement.setAttribute("data-theme", "light");
-          }
-          localStorage.setItem("theme", next);
-        });
+      const applyTheme = (next) => {
+        if (next === "dark") {
+          document.documentElement.classList.add("dark");
+          document.documentElement.setAttribute("data-theme", "dark");
+        } else {
+          document.documentElement.classList.remove("dark");
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+        if (typeof localStorage !== "undefined") localStorage.setItem("theme", next);
+      };
+      const toggleTheme = () => {
+        const isDark = document.documentElement.classList.contains("dark");
+        applyTheme(isDark ? "light" : "dark");
+      };
+      document.getElementById("theme-toggle")?.addEventListener("click", toggleTheme);
+      document.getElementById("theme-toggle-mobile")?.addEventListener("click", toggleTheme);
+
+      // Mobile nav drawer
+      const navToggle = document.getElementById("nav-toggle");
+      const mobileNav = document.getElementById("mobile-nav");
+      const navOpenIcon = document.getElementById("nav-open-icon");
+      const navCloseIcon = document.getElementById("nav-close-icon");
+      const setNav = (open) => {
+        if (!mobileNav || !navToggle) return;
+        mobileNav.classList.toggle("hidden", !open);
+        navToggle.setAttribute("aria-expanded", String(open));
+        navToggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+        navOpenIcon?.classList.toggle("hidden", open);
+        navCloseIcon?.classList.toggle("hidden", !open);
+      };
+      navToggle?.addEventListener("click", () => {
+        setNav(mobileNav?.classList.contains("hidden") ?? true);
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") setNav(false);
+      });
+      mobileNav?.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setNav(false)));
+
+      // CSS-only scroll reveal
+      const revealEls = document.querySelectorAll(".reveal");
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (reduce || !("IntersectionObserver" in window)) {
+        revealEls.forEach((el) => el.classList.add("is-visible"));
+      } else {
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                io.unobserve(entry.target);
+              }
+            });
+          },
+          { rootMargin: "0px 0px -8% 0px", threshold: 0.08 }
+        );
+        revealEls.forEach((el) => io.observe(el));
       }
     </script>
     <!-- Universal Pop-Out Briefing Modal -->
