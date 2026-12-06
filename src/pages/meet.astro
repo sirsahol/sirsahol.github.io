@@ -1,6 +1,5 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import FloatingContactDock from "../components/FloatingContactDock.astro";
 
 // meet.astro — Dedicated SOTA Architecture Briefing & Advisory Booking Page
 // Alabaster / Ceramic Design System • Zero Pills • Crisp Rectangular Geometry
@@ -307,8 +306,6 @@ import FloatingContactDock from "../components/FloatingContactDock.astro";
       const confirmedMeetLink = document.getElementById("confirmed-meet-link");
       const confirmedGcalLink = document.getElementById("confirmed-gcal-link");
 
-      let selectedSlotData = null;
-
       // 1. Generate Realistic Schedule Matrix (Hospitality Scarcity Pattern)
       function generateMatrix() {
         if (!matrixContainer) return;
@@ -367,7 +364,7 @@ import FloatingContactDock from "../components/FloatingContactDock.astro";
                 <span class="text-[10px] uppercase font-bold tracking-wider group-hover:underline">Open →</span>
               `;
               slotBtn.addEventListener("click", () => {
-                selectSlot(slotDate, slotBtn);
+                selectSlot(slotDate);
               });
             } else {
               slotBtn.className = "w-full py-2 px-3 rounded-md text-xs font-mono text-zinc-400 dark:text-zinc-600 flex items-center justify-between border border-dashed border-zinc-200 dark:border-zinc-800/80 bg-zinc-50/50 dark:bg-zinc-950/30 cursor-not-allowed";
@@ -385,8 +382,7 @@ import FloatingContactDock from "../components/FloatingContactDock.astro";
         });
       }
 
-      function selectSlot(dateObj, triggerEl) {
-        selectedSlotData = dateObj;
+      function selectSlot(dateObj) {
         const formatted = dateObj.toLocaleDateString([], {
           weekday: "long",
           month: "short",
@@ -408,7 +404,6 @@ import FloatingContactDock from "../components/FloatingContactDock.astro";
       if (cancelBtn) {
         cancelBtn.addEventListener("click", () => {
           if (drawer) drawer.classList.add("hidden");
-          selectedSlotData = null;
         });
       }
 

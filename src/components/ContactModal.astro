@@ -294,27 +294,21 @@
     return `mailto:${OWNER_EMAIL}?subject=${subject}&body=${body}`;
   }
 
-  function copyTextToClipboard(text, triggerEl, successLabel = "✓ Brief copied to clipboard") {
+  async function copyTextToClipboard(text, triggerEl, successLabel = "✓ Brief copied to clipboard") {
     const originalText = triggerEl.textContent;
-    navigator.clipboard.writeText(text).then(() => {
-      triggerEl.textContent = successLabel;
-      setTimeout(() => {
-        triggerEl.textContent = originalText;
-      }, 2500);
-    }).catch(() => {
-      const ta = document.createElement("textarea");
-      ta.value = text;
-      ta.style.position = "fixed";
-      ta.style.opacity = "0";
-      document.body.appendChild(ta);
-      ta.select();
-      document.execCommand("copy");
-      document.body.removeChild(ta);
-      triggerEl.textContent = successLabel;
-      setTimeout(() => {
-        triggerEl.textContent = originalText;
-      }, 2500);
-    });
+    let label = successLabel;
+    try {
+      if (!navigator.clipboard?.writeText) {
+        throw new Error("Clipboard API unavailable");
+      }
+      await navigator.clipboard.writeText(text);
+    } catch {
+      label = "Copy manually — clipboard unavailable";
+    }
+    triggerEl.textContent = label;
+    setTimeout(() => {
+      triggerEl.textContent = originalText;
+    }, 2500);
   }
 
   modalCopyBtn?.addEventListener("click", () => {
