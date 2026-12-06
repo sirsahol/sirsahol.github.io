@@ -1,6 +1,6 @@
 {
   "repository": "sirsahol/professional-records",
-  "generated_at": "2026-11-27T12:40:20.936149+00:00",
+  "generated_at": "2026-12-06T14:46:44.795914+00:00",
   "target_destination": "personal_site",
   "projects_count": 16,
   "projects": [
@@ -11,7 +11,8 @@
       "processed-date": "2026-11-11",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "c178df07532817e79724c67d8e629723261391c7ba942bc1bd4507a87969d0b9",
+      "document-sha256": "febcad78418231d9fcec09fa044f6ac0976fcf2f74d569ac1864c5ed4e9c2570",
+      "domain": "web-apps",
       "attribution": {
         "relationship": "client_engagement",
         "ownership": "client_partner",
@@ -55,7 +56,8 @@
       "processed-date": "2026-11-09",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "99a0cf8f188f6c1bb510217fe09cf6e306d6e9d860ec9717708800176cad254e",
+      "document-sha256": "9a72b5da0065fd2a6c8d2257b6ffc5b4782c09bc43f3b28ac62e00a0673b3023",
+      "domain": "edge-ml",
       "attribution": {
         "relationship": "independent_venture",
         "ownership": "personal",
@@ -99,7 +101,8 @@
       "processed-date": "2026-11-27",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "89cf1d8c38ce3b02ba382a2080edc046610b921f9664d518da91c6121cb57eec",
+      "document-sha256": "8b2564fb71856dfb9348dacf7c2b3b8ccac8a93c92b357075a93c0a0534fc360",
+      "domain": "edge-ml",
       "attribution": {
         "relationship": "independent_venture",
         "ownership": "personal",
@@ -143,7 +146,8 @@
       "processed-date": "2026-11-08",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "fe0a669e7ec841b80a8db3e3e6788b9a36d3f8a3328075b8dde876a1ee3af408",
+      "document-sha256": "1a5624cf25a748ff25211c8a7fe984b40c6b174cce3f4afc4ac93472bf512759",
+      "domain": "infrastructure",
       "attribution": {
         "relationship": "venture_product",
         "ownership": "creative_tech_studios",
@@ -187,7 +191,8 @@
       "processed-date": "2026-11-03",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "04cc1faac4bad108a9058f2308b3f16f352c0ef1d7ccf1a8de923dcc62dddddf",
+      "document-sha256": "59e29fa623971086f3586ad1219ec6c75a65365ff56d2ac7d966fcbc6c8dfb0b",
+      "domain": "web-apps",
       "attribution": {
         "relationship": "venture_product",
         "ownership": "creative_tech_studios",
@@ -231,7 +236,8 @@
       "processed-date": "2026-11-03",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "1113d3f5012817fe6435074facc9ea986462953428e58dabde09bfbc4adab95f",
+      "document-sha256": "bd1b7a34f5c0bd9d8bd2c0f6a67c7fefde250cd12af27ed61b243fcc82ab493a",
+      "domain": "infrastructure",
       "attribution": {
         "relationship": "internal_tooling",
         "ownership": "personal",
@@ -275,7 +281,8 @@
       "processed-date": "2026-11-03",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "0338393b99401db5e6ca88e280c040cb776bdbfba3e166cbe2d9cfa7a5da951e",
+      "document-sha256": "34d42b966dcd5365673f88ed7ae0e4e03de86440d9517cbc62504653a211da7d",
+      "domain": "web-apps",
       "attribution": {
         "relationship": "venture_product",
         "ownership": "creative_tech_studios",
@@ -319,7 +326,8 @@
       "processed-date": "2026-11-27",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "e0d186b30da15a51b1a16a52ee7c6f565e0d41cdd58fb7705d52ab95b10c7eb2",
+      "document-sha256": "f83959cf44ae0bb82a27b64d9af1b74b2c880c141a8b91b48dbae7045f596d8f",
+      "domain": "edge-ml",
       "attribution": {
         "relationship": "independent_venture",
         "ownership": "personal",
@@ -375,7 +383,8 @@
       "processed-date": "2026-11-27",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "0a430790ce3de46ae79aa99ddef31b8bc5aa0df1d060f1cf6270ce44764c55b9",
+      "document-sha256": "b5196e026ff449686eec19297bf09e269101e5c9f9cf2952e1a3411e5d30842f",
+      "domain": "infrastructure",
       "attribution": {
         "relationship": "venture_infrastructure",
         "ownership": "creative_tech_studios",
@@ -419,7 +428,8 @@
       "processed-date": "2026-11-03",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "0c9cea3cdb1f919f7cab772f8d0e79bc928fbecf2e6085183cfa71d13c5fdea2",
+      "document-sha256": "34bf1008b348f65fa59b920c84f0b8bdbfaa91c9d406f772aaff215ba5bafcc7",
+      "domain": "web-apps",
       "attribution": {
         "relationship": "client_engagement",
         "ownership": "client_partner",
@@ -463,7 +473,8 @@
       "processed-date": "2026-11-11",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "b58c4a88188986f8d9e59f764d9fe58b1eee201064dc9f368aef84728c75b50e",
+      "document-sha256": "f3669ccb262d72a282133c447217e95cd4a0249412037ae80a3b3dfd2397d26a",
+      "domain": "web-apps",
       "attribution": {
         "relationship": "client_engagement",
         "ownership": "client_partner",
@@ -507,7 +518,8 @@
       "processed-date": "2026-11-27",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "303925649f7806a5d649a7a9b56783360d30b1127bb61c1b82ad7f448a335c37",
+      "document-sha256": "7b4d6e211e187dd6df2820e82259386cf3aa498c236f1fb6f51200ba55eeb41d",
+      "domain": "edge-ml",
       "attribution": {
         "relationship": "independent_venture",
         "ownership": "personal",
@@ -551,7 +563,8 @@
       "processed-date": "2026-11-03",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "761b198cdcfd5a8922fb61034598320480f0c610caa8d44cb75b025eafab3349",
+      "document-sha256": "46bd2684dace395d629a004e806858ce264b754ef521126d27bd9fcee844c545",
+      "domain": "infrastructure",
       "attribution": {
         "relationship": "internal_tooling",
         "ownership": "personal",
@@ -595,7 +608,8 @@
       "processed-date": "2026-11-03",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "f51386134c4b53c789fbbe6e66618256e53aa8246f6bbc21ac8d3456a2452c04",
+      "document-sha256": "9bb0d0d75e7ee2ee89245377344feaa5d6a0c4190c293f6ca1da06eba99c3860",
+      "domain": "infrastructure",
       "attribution": {
         "relationship": "venture_infrastructure",
         "ownership": "creative_tech_studios",
@@ -639,7 +653,8 @@
       "processed-date": "2026-11-11",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "c315e03457ad86b0ef9d1e990a52a68a24c195630794d2062228c3fd3e185e04",
+      "document-sha256": "babc06a68a5a1ffc6c020dfec384c17d0aa5dbf613c638724ef5aecc41b58d89",
+      "domain": "web-apps",
       "attribution": {
         "relationship": "client_engagement",
         "ownership": "client_partner",
@@ -683,7 +698,8 @@
       "processed-date": "2026-11-22",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "95b10ac8d3cd5329797781af10aa94691c5b78a9b138dce873f626749147f662",
+      "document-sha256": "f68e11362e7b685936f8369afeb3b70217ff63d0e6cef2cb3f4ad26286491a62",
+      "domain": "web-apps",
       "attribution": {
         "relationship": "independent_venture",
         "ownership": "personal",
