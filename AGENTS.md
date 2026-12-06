@@ -72,9 +72,16 @@ Every asset MUST record `group_id`, `family`, `variant_of` (anchor asset id) and
 
 ### 6.3 Enforced gate
 * CI runs `python scripts/check-asset-drift.py --dir public/images --json-out drift_report.json`. It fails the build on:
-  * **variant drift** — edge-mask IoU below the family threshold (theme/treatment ≥ 0.50, responsive ≥ 0.60);
+  * **variant drift** — measured on **structure**, **polarity-invariant palette**, and **RGBA `--paper` cast**, because structure alone is blind to an art-medium swap or cool border halo:
+    * `grad_ncc` — zero-normalised cross-correlation on polarity-invariant gradient magnitude (`pass >= 0.70`, `warn >= 0.55` for `theme`/`treatment`; `pass >= 0.80`, `warn >= 0.65` for `responsive`)
+    * `d_chroma` — directional glaze check `chroma_delta = subj_chroma_v - subj_chroma_a` in `[-0.10, +0.045]` (`abs_chroma = (max - min) / 255.0` over pixels `> 32` from modal paper; caps chroma inflation at `+0.045` while allowing up to `0.10` attenuation from translucent watercolor glazes on `#14110d` dark paper)
+    * `pigment_bleed <= 0.065` — mean `abs_chroma` in the variant at anchor greyscale-ink coordinates (`abs_chroma <= 0.04` and `> 48` from modal paper)
+    * `hue_cos >= 0.65` — cosine similarity of 12-bin `abs_chroma`-weighted hue histograms (`abs_chroma > 0.08`)
+    * `paper_drop >= 0.35` and `variant_paper_luma <= 0.35` — modal paper luminance must invert for `theme` variants
+    * RGBA `--paper` cast check — when corner `alpha < 250`, `vignette_cast_delta <= 10` (`|median(b - r) - (DARK_PAPER[2] - DARK_PAPER[0])|` on outer-25% opaque pixels `alpha >= 250` against `--paper` `#14110d`, `-7`)
   * **unregistered** assets — no entry in `public/images/_provenance.json`;
   * **tampered** assets — on-disk sha256 ≠ ledger sha256.
+* Calibration evidence: `web-apps` passes (`grad_ncc` 0.937, `d_chroma` 0.009, `pigment_bleed` 0.047, `hue_cos` 0.789); the 2026-12-06 incident pairs fail across structural drift (`edge-ml` 0.520, `infrastructure` 0.489), `d_chroma`/`pigment_bleed`/`hue_cos`, and cool RGBA vignette halo (`hero-editorial-wash` 15.0, `operator-clay-3d` 14.0). Thresholds are calibrated on a small corpus — treat them as a starting point to re-validate, not as physical constants.
 * `.github/workflows/deploy.yml` runs this before build. **Do not bypass or `continue-on-error` this step.**
 * Adding or replacing an image without updating `_provenance.json` is a build break, by design.
 

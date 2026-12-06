@@ -11,4 +11,8 @@ dist/
 .research_state/
 
 # CI-generated asset drift report (not source)
-/drift_report.json
+**/drift_report.json
+
+# Python bytecode caches
+__pycache__/
+*.py[cod]

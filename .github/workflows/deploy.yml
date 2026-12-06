@@ -44,7 +44,10 @@ jobs:
           python-version: "3.12"
 
       - name: Install asset-gate deps
-        run: python -m pip install --quiet pillow
+        run: python -m pip install --quiet pillow pytest
+
+      - name: Asset gate self-tests
+        run: python -m pytest scripts/test_check_asset_drift.py -q
 
       # Blocks variant drift (e.g. a dark-mode image that is not the light
       # image) and unregistered/ungoverned imagery. See AGENTS.md §6.
