@@ -1,43 +1,170 @@
 ---
-// Systems Topography Component — Edge-to-edge, scaled typography
+// Systems Topography — inline SVG node graph (Edge → Mesh → Cloud).
+// Accessible: role=img + title/desc, focusable nodes with per-node <title>.
+// Theme-aware via CSS variables; animation suppressed under prefers-reduced-motion.
 ---
 
-<div>
-  <div class="flex items-baseline justify-between pb-3 mb-6 border-b border-zinc-200 dark:border-zinc-800">
-    <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100">
+<section aria-labelledby="topo-heading">
+  <div class="flex items-baseline justify-between pb-3 mb-8 border-b" style="border-color: var(--line);">
+    <h2 id="topo-heading" class="font-display text-2xl sm:text-3xl font-semibold tracking-tight" style="color: var(--ink);">
       Distributed Architecture Topography
     </h2>
-    <span class="text-xs sm:text-sm font-mono text-zinc-500">
-      Production Enclave
-    </span>
+    <span class="eyebrow">Production Enclave</span>
   </div>
 
-  <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pt-2">
-    <!-- Node 1: Workstation -->
-    <div class="border-t border-zinc-200 dark:border-zinc-800 pt-4 space-y-2">
-      <div class="text-xs sm:text-sm font-mono text-zinc-500 uppercase tracking-wider">01 • Edge Workstation</div>
-      <div class="text-base sm:text-lg font-bold text-zinc-900 dark:text-zinc-100">Apple Silicon Node</div>
-      <p class="text-zinc-600 dark:text-zinc-400 leading-relaxed text-sm sm:text-base">
-        Local quantization via <strong class="text-zinc-800 dark:text-zinc-200 font-mono">mlx-foundry</strong> (4/8/16-bit + LiteRT) and background GUI agent automation with <strong class="text-zinc-800 dark:text-zinc-200 font-mono">silicon-grounder</strong> on isolated virtual displays.
-      </p>
-    </div>
+  <svg
+    class="topography w-full h-auto"
+    viewBox="0 0 1000 300"
+    role="img"
+    aria-labelledby="topo-svg-title topo-svg-desc"
+    preserveAspectRatio="xMidYMid meet"
+  >
+    <title id="topo-svg-title">Distributed architecture topography</title>
+    <desc id="topo-svg-desc">
+      Three connected layers: an Apple Silicon edge workstation running local quantized models, a
+      point-to-point Tailscale device mesh, and a hardened Platform-Core edge enclave behind a
+      Cloudflare origin shield.
+    </desc>
 
-    <!-- Node 2: Tailnet Mesh -->
-    <div class="border-t border-zinc-200 dark:border-zinc-800 pt-4 space-y-2">
-      <div class="text-xs sm:text-sm font-mono text-zinc-500 uppercase tracking-wider">02 • Overlay Mesh</div>
-      <div class="text-base sm:text-lg font-bold text-zinc-900 dark:text-zinc-100">Tailscale Device Mesh</div>
-      <p class="text-zinc-600 dark:text-zinc-400 leading-relaxed text-sm sm:text-base">
-        Point-to-point WireGuard mesh routing cross-node execution slots, HMAC approval gates, and zero public inbound ports on lighthouse relays.
-      </p>
-    </div>
+    <defs>
+      <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0,0 L10,5 L0,10 z" fill="var(--line-strong)" />
+      </marker>
+    </defs>
 
-    <!-- Node 3: Cloud Control Plane -->
-    <div class="border-t border-zinc-200 dark:border-zinc-800 pt-4 space-y-2">
-      <div class="text-xs sm:text-sm font-mono text-zinc-500 uppercase tracking-wider">03 • Edge Enclave</div>
-      <div class="text-base sm:text-lg font-bold text-zinc-900 dark:text-zinc-100">Platform-Core Control Plane</div>
-      <p class="text-zinc-600 dark:text-zinc-400 leading-relaxed text-sm sm:text-base">
-        Cloudflare Anycast origin shield dropping unauthenticated probes, Go API gateways, and PostgreSQL 16 with continuous Litestream WAL replication.
-      </p>
-    </div>
-  </div>
-</div>
+    <!-- Spine connector -->
+    <line x1="200" y1="120" x2="800" y2="120" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="2 7" />
+
+    <!-- Node 1: Edge Workstation -->
+    <g class="topo-node" tabindex="0" role="group" aria-label="Edge Workstation: Apple Silicon node">
+      <title>01 — Edge Workstation: local quantization via mlx-foundry and GUI automation via silicon-grounder on isolated virtual displays.</title>
+      <circle cx="160" cy="120" r="34" />
+      <circle class="pulse" cx="160" cy="120" r="34" />
+      <text x="160" y="125" class="glyph">01</text>
+      <text x="160" y="200" class="node-title">Edge Workstation</text>
+      <text x="160" y="224" class="node-sub">Apple Silicon Node</text>
+      <text x="160" y="248" class="node-cap">Local MLX quantization</text>
+    </g>
+
+    <!-- Node 2: Overlay Mesh -->
+    <g class="topo-node" tabindex="0" role="group" aria-label="Overlay Mesh: Tailscale device mesh">
+      <title>02 — Overlay Mesh: point-to-point WireGuard routing, HMAC approval gates, zero public inbound ports.</title>
+      <circle cx="500" cy="120" r="34" />
+      <circle class="pulse" cx="500" cy="120" r="34" />
+      <text x="500" y="125" class="glyph">02</text>
+      <text x="500" y="200" class="node-title">Overlay Mesh</text>
+      <text x="500" y="224" class="node-sub">Tailscale Device Mesh</text>
+      <text x="500" y="248" class="node-cap">WireGuard, zero open ports</text>
+    </g>
+
+    <!-- Node 3: Edge Enclave -->
+    <g class="topo-node" tabindex="0" role="group" aria-label="Edge Enclave: Platform-Core control plane">
+      <title>03 — Edge Enclave: Cloudflare Anycast origin shield, Go API gateways, PostgreSQL 16 with continuous Litestream WAL replication.</title>
+      <circle cx="840" cy="120" r="34" />
+      <circle class="pulse" cx="840" cy="120" r="34" />
+      <text x="840" y="125" class="glyph">03</text>
+      <text x="840" y="200" class="node-title">Edge Enclave</text>
+      <text x="840" y="224" class="node-sub">Platform-Core Control Plane</text>
+      <text x="840" y="248" class="node-cap">Anycast shield + Litestream</text>
+    </g>
+  </svg>
+
+  <p class="mt-6 text-sm sm:text-base leading-relaxed max-w-3xl" style="color: var(--ink-faint);">
+    Requests move from local quantized inference on Apple Silicon, across a private point-to-point
+    mesh with zero open inbound ports, into a hardened edge enclave behind an origin shield.
+  </p>
+</section>
+
+<style>
+  .topography {
+    color: var(--ink);
+  }
+
+  .topo-node circle:first-of-type {
+    fill: var(--paper-raised);
+    stroke: var(--line-strong);
+    stroke-width: 1.5;
+    transition: stroke 0.25s ease, fill 0.25s ease;
+  }
+
+  .topo-node .glyph {
+    text-anchor: middle;
+    font-family: "Fraunces Variable", ui-serif, Georgia, serif;
+    font-size: 22px;
+    font-weight: 600;
+    fill: var(--accent);
+  }
+
+  .topo-node .node-title {
+    text-anchor: middle;
+    font-family: "Fraunces Variable", ui-serif, Georgia, serif;
+    font-size: 19px;
+    font-weight: 600;
+    fill: var(--ink);
+  }
+
+  .topo-node .node-sub {
+    text-anchor: middle;
+    font-family: "Inter Variable", sans-serif;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    fill: var(--ink-faint);
+  }
+
+  .topo-node .node-cap {
+    text-anchor: middle;
+    font-family: "Inter Variable", sans-serif;
+    font-size: 12.5px;
+    fill: var(--ink-faint);
+    opacity: 0.85;
+  }
+
+  .topo-node .pulse {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 1.25;
+    opacity: 0;
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: topo-pulse 3.6s ease-out infinite;
+  }
+
+  .topo-node:nth-of-type(2) .pulse { animation-delay: 0.9s; }
+  .topo-node:nth-of-type(3) .pulse { animation-delay: 1.8s; }
+
+  @keyframes topo-pulse {
+    0% { opacity: 0.5; transform: scale(1); }
+    70% { opacity: 0; transform: scale(1.55); }
+    100% { opacity: 0; transform: scale(1.55); }
+  }
+
+  .topo-node {
+    cursor: default;
+    outline: none;
+  }
+
+  .topo-node:hover circle:first-of-type,
+  .topo-node:focus-visible circle:first-of-type {
+    stroke: var(--accent);
+    fill: var(--paper-sunken);
+  }
+
+  .topo-node:focus-visible {
+    outline: none;
+  }
+
+  .topo-node:focus-visible .node-title {
+    text-decoration: underline;
+    text-decoration-color: var(--accent);
+    text-underline-offset: 5px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .topo-node .pulse {
+      animation: none;
+      opacity: 0;
+    }
+  }
+</style>

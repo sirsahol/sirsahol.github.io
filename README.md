@@ -90,17 +90,22 @@ sirsahol.github.io/
 │   └── robots.txt                 # Search crawler directives
 ├── src/
 │   ├── components/
-│   │   └── SystemsTopography.astro# Unboxed interactive system network diagram
+│   │   ├── SystemsTopography.astro# Accessible inline-SVG architecture node graph
+│   │   ├── ContactInlet.astro     # 3-phase inline contact form (Normalize→Sanitize→Validate)
+│   │   ├── ContactModal.astro     # Pop-out briefing dialog
+│   │   └── FloatingContactDock.astro
 │   ├── data/
-│   │   └── records-summary.json   # Verified systems dataset
+│   │   ├── records-summary.json   # Verified systems dataset (auto-fed from professional-records)
+│   │   └── taxonomy.ts            # Domain adapter: SOT `domain` first → overrides → "Other"
 │   ├── layouts/
-│   │   └── BaseLayout.astro       # Core HTML shell, anti-FOUC theme script, and JSON-LD
+│   │   └── BaseLayout.astro       # Shell, anti-FOUC theme, mobile nav drawer, scroll reveal, JSON-LD
 │   ├── pages/
-│   │   ├── index.astro            # Portfolio homepage gateway
-│   │   ├── systems/index.astro    # Full systems directory & classification matrix
-│   │   └── projects/[slug].astro  # Deep architectural case study pages
+│   │   ├── index.astro            # Editorial home: 3 data-driven chapters + topography
+│   │   ├── systems/index.astro    # Data-driven systems directory (no hardcoded categories)
+│   │   ├── projects/[slug].astro  # Deep architectural case studies
+│   │   └── meet.astro             # Architecture briefing booking engine
 │   └── styles/
-│       └── global.css             # Tailwind v4 import & custom theme variants
+│       └── global.css             # Editorial Warmth tokens, Fraunces/Inter fonts, prose
 ├── astro.config.mjs               # Astro framework configuration
 └── package.json
 ```
