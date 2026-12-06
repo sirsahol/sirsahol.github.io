@@ -10,7 +10,6 @@ interface Project {
 }
 
 interface Props {
-  index: number;
   ordinal: string;
   label: string;
   chapter: string;
@@ -21,10 +20,9 @@ interface Props {
   count: number;
   flagship: Project[];
   reverse?: boolean;
-  featured?: boolean;
 }
 
-const { index, ordinal, label, chapter, anchor, image, accent, accentDark, count, flagship, reverse = false, featured = false } = Astro.props;
+const { ordinal, label, chapter, anchor, image, accent, accentDark, count, flagship, reverse = false } = Astro.props;
 
 const imgSrc = `/images/chapters/${image}-light.webp`;
 const imgSrcDark = `/images/chapters/${image}-dark.webp`;
@@ -42,15 +40,23 @@ const short = label.replace(/\s*&\s*.*$/, "");
       <div class="image-anchor-group relative overflow-hidden rounded-[2px]">
         <img
           src={imgSrc}
+          srcset={`/images/chapters/${image}-light-640.webp 640w, ${imgSrc} 1150w`}
+          sizes="(min-width: 1024px) 50vw, 100vw"
           alt={`Editorial ink and watercolor illustration for ${label}`}
           class="chapter-art block dark:hidden w-full h-auto object-cover"
+          width="1150"
+          height="642"
           loading="lazy"
           decoding="async"
         />
         <img
           src={imgSrcDark}
+          srcset={`/images/chapters/${image}-dark-640.webp 640w, ${imgSrcDark} 1150w`}
+          sizes="(min-width: 1024px) 50vw, 100vw"
           alt={`Editorial ink and watercolor illustration for ${label} (dark theme)`}
           class="chapter-art hidden dark:block w-full h-auto object-cover"
+          width="1150"
+          height="642"
           loading="lazy"
           decoding="async"
         />

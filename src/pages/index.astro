@@ -39,16 +39,26 @@ const anchorFor = (id: string) => id; // edge-ml | infrastructure | web-apps
         <div class="hero-frame w-full max-w-md lg:max-w-none">
           <img
             src="/images/hero-editorial-wash.webp"
+            srcset="/images/hero-editorial-wash-640.webp 640w, /images/hero-editorial-wash-900.webp 900w, /images/hero-editorial-wash.webp 1200w"
+            sizes="(min-width: 1024px) 40vw, 90vw"
             alt="Saheed Olaide — literary ink and watercolor portrait (light theme)"
             class="w-full h-auto object-cover block dark:hidden"
+            width="1200"
+            height="670"
             loading="eager"
+            fetchpriority="high"
             decoding="async"
           />
           <img
             src="/images/hero-editorial-wash-dark.webp"
+            srcset="/images/hero-editorial-wash-dark-640.webp 640w, /images/hero-editorial-wash-dark-900.webp 900w, /images/hero-editorial-wash-dark.webp 1200w"
+            sizes="(min-width: 1024px) 40vw, 90vw"
             alt="Saheed Olaide — luminous chalk and watercolor constellation portrait (dark theme)"
             class="w-full h-auto object-cover hidden dark:block"
+            width="1200"
+            height="670"
             loading="eager"
+            fetchpriority="high"
             decoding="async"
           />
         </div>
@@ -73,7 +83,6 @@ const anchorFor = (id: string) => id; // edge-ml | infrastructure | web-apps
     <div>
       {chapters.map((chapter, i) => (
         <ChapterSpread
-          index={i}
           ordinal={ordinals[i] ?? String(i + 1)}
           label={chapter.meta.label}
           chapter={chapter.meta.chapter}
@@ -84,7 +93,6 @@ const anchorFor = (id: string) => id; // edge-ml | infrastructure | web-apps
           count={chapter.count}
           flagship={chapter.flagship}
           reverse={i % 2 === 1}
-          featured={i === 0}
         />
       ))}
     </div>
@@ -100,15 +108,23 @@ const anchorFor = (id: string) => id; // edge-ml | infrastructure | web-apps
     <div class="relative w-full">
       <img
         src="/images/operator-clay-3d.webp"
+        srcset="/images/operator-clay-3d-640.webp 640w, /images/operator-clay-3d.webp 1200w"
+        sizes="100vw"
         alt="Hands-on systems architect assembling miniature server infrastructure (light theme)"
         class="w-full h-[clamp(320px,52vw,600px)] object-cover object-center block dark:hidden"
+        width="1200"
+        height="670"
         loading="lazy"
         decoding="async"
       />
       <img
         src="/images/operator-clay-3d-dark.webp"
+        srcset="/images/operator-clay-3d-dark-640.webp 640w, /images/operator-clay-3d-dark.webp 1200w"
+        sizes="100vw"
         alt="Hands-on systems architect assembling miniature server infrastructure in dark datacenter lighting (dark theme)"
         class="w-full h-[clamp(320px,52vw,600px)] object-cover object-center hidden dark:block"
+        width="1200"
+        height="670"
         loading="lazy"
         decoding="async"
       />
