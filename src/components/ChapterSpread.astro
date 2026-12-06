@@ -1,0 +1,187 @@
+---
+// ChapterSpread.astro — image-led editorial chapter for the home page.
+// Alternating orientation, per-chapter accent wash, dual-theme ink/watercolor art,
+// and a focal grab into /systems on the illustration (deep-link + hover cue).
+
+interface Project {
+  slug: string;
+  name: string;
+  summary: string;
+}
+
+interface Props {
+  index: number;
+  ordinal: string;
+  label: string;
+  chapter: string;
+  anchor: string;
+  image: string;
+  accent: string;
+  accentDark: string;
+  count: number;
+  flagship: Project[];
+  reverse?: boolean;
+  featured?: boolean;
+}
+
+const { index, ordinal, label, chapter, anchor, image, accent, accentDark, count, flagship, reverse = false, featured = false } = Astro.props;
+
+const imgSrc = `/images/chapters/${image}-light.webp`;
+const imgSrcDark = `/images/chapters/${image}-dark.webp`;
+const short = label.replace(/\s*&\s*.*$/, "");
+---
+
+<section
+  class="chapter relative"
+  style={`--chapter-accent:${accent};--chapter-accent-dark:${accentDark};`}
+  aria-labelledby={`chapter-h-${anchor}`}
+>
+  <div class={`grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center ${reverse ? "lg:[direction:rtl]" : ""}`}>
+    <!-- Art -->
+    <div class={`lg:col-span-6 ${reverse ? "lg:[direction:ltr]" : ""}`}>
+      <div class="image-anchor-group relative overflow-hidden rounded-[2px]">
+        <img
+          src={imgSrc}
+          alt={`Editorial ink and watercolor illustration for ${label}`}
+          class="chapter-art block dark:hidden w-full h-auto object-cover"
+          loading="lazy"
+          decoding="async"
+        />
+        <img
+          src={imgSrcDark}
+          alt={`Editorial ink and watercolor illustration for ${label} (dark theme)`}
+          class="chapter-art hidden dark:block w-full h-auto object-cover"
+          loading="lazy"
+          decoding="async"
+        />
+        <a
+          href={`/systems#${anchor}`}
+          class="image-anchor"
+          aria-label={`Explore all ${count} ${short} systems`}
+        >
+          <span class="anchor-pill">Explore {short} <span aria-hidden="true">→</span></span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Copy -->
+    <div class={`lg:col-span-6 ${reverse ? "lg:[direction:ltr]" : ""}`}>
+      <div class="space-y-5">
+        <div class="flex items-center gap-3">
+          <span class="chapter-num">{ordinal}</span>
+          <span class="chapter-rule" aria-hidden="true"></span>
+          <span class="chapter-count">{count} systems</span>
+        </div>
+
+        <h2 id={`chapter-h-${anchor}`} class="font-display text-3xl sm:text-4xl font-semibold leading-[1.08] tracking-tight" style="color: var(--ink);">
+          <a href={`/systems#${anchor}`} class="transition-colors hover:opacity-70">{label}</a>
+        </h2>
+
+        <p class="font-display text-lg sm:text-xl leading-relaxed" style="color: var(--ink-soft); max-width: 46ch;">
+          {chapter}
+        </p>
+
+        <ul class="pt-1 space-y-0">
+          {flagship.map((p) => (
+            <li>
+              <a href={`/projects/${p.slug}`} class="chapter-system group flex items-baseline justify-between gap-4 py-3 border-t" style="border-color: var(--line);">
+                <span class="min-w-0">
+                  <span class="block font-display text-base sm:text-lg font-semibold transition-colors group-hover:opacity-70" style="color: var(--ink);">{p.name}</span>
+                  {p.summary && <span class="block text-sm mt-0.5 truncate" style="color: var(--ink-faint);">{p.summary}</span>}
+                </span>
+                <span class="shrink-0 text-sm font-medium transition-transform group-hover:translate-x-0.5" style="color: var(--accent);" aria-hidden="true">→</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+
+        <a href={`/systems#${anchor}`} class="inline-block text-sm font-medium underline underline-offset-4 decoration-1 pt-1 transition-colors hover:opacity-70" style="text-decoration-color: var(--acc, var(--chapter-accent)); color: var(--ink-soft);">
+          Explore all {count} {short} systems →
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .chapter {
+    padding-block: clamp(2.5rem, 5vw, 4.5rem);
+    --acc: var(--chapter-accent);
+  }
+  :global(html.dark) .chapter {
+    --acc: var(--chapter-accent-dark);
+  }
+
+  .image-anchor-group {
+    background-color: var(--paper-sunken);
+  }
+
+  .chapter-art {
+    transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  .image-anchor-group:hover .chapter-art {
+    transform: scale(1.02);
+  }
+
+  .image-anchor {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    padding: 1rem;
+    text-decoration: none;
+  }
+  .anchor-pill {
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.45rem 0.85rem;
+    border-radius: 999px;
+    background-color: color-mix(in srgb, var(--paper) 82%, transparent);
+    color: var(--ink);
+    border: 1px solid var(--line-strong);
+    backdrop-filter: blur(6px);
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+  }
+  .image-anchor-group:hover .anchor-pill,
+  .image-anchor:focus-visible .anchor-pill {
+    opacity: 1;
+    transform: none;
+  }
+  .image-anchor:focus-visible {
+    outline: 2px solid var(--acc);
+    outline-offset: -2px;
+    border-radius: 2px;
+  }
+
+  .chapter-num {
+    font-family: var(--font-serif);
+    font-size: clamp(2.4rem, 5vw, 3.6rem);
+    line-height: 0.9;
+    font-weight: 300;
+    color: var(--acc);
+    font-optical-sizing: auto;
+  }
+  .chapter-rule {
+    height: 1px;
+    flex: 1;
+    background-color: var(--line);
+  }
+  .chapter-count {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .chapter-art,
+    .image-anchor-group:hover .chapter-art {
+      transform: none;
+      transition: none;
+    }
+  }
+</style>

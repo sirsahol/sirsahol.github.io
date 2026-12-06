@@ -36,6 +36,12 @@ interface DomainMeta {
   chapter: string;
   /** Slugs to feature in the home chapter (in order); falls back to first projects. */
   flagship: string[];
+  /** Hero illustration slug (public/images/chapters/<slug>-{light,dark}.webp). */
+  image: string;
+  /** Per-chapter accent wash colour (used for section tints + rules). */
+  accent: string;
+  /** Lighter accent variant tuned for dark paper (WCAG AA-large on #14110d). */
+  accentDark: string;
 }
 
 export const DOMAIN_META: Record<DomainId, DomainMeta> = {
@@ -46,6 +52,9 @@ export const DOMAIN_META: Record<DomainId, DomainMeta> = {
     chapter:
       "Quantization runtimes and local inference on Apple Silicon unified memory — models that run on the machine in front of you.",
     flagship: ["mlx-foundry", "silicon-grounder"],
+    image: "edge-ml",
+    accent: "#3f5c9a",
+    accentDark: "#7d99cf",
   },
   infrastructure: {
     label: "Distributed Infrastructure & Control Planes",
@@ -54,6 +63,9 @@ export const DOMAIN_META: Record<DomainId, DomainMeta> = {
     chapter:
       "Zero-host-port enclaves, private device meshes, and edge relays — infrastructure that stays quiet and hardened.",
     flagship: ["platform-core", "device-mesh"],
+    image: "infrastructure",
+    accent: "#9a6a2e",
+    accentDark: "#c99a55",
   },
   "web-apps": {
     label: "Web Applications & Deployed Platforms",
@@ -61,7 +73,10 @@ export const DOMAIN_META: Record<DomainId, DomainMeta> = {
     order: 3,
     chapter:
       "Production web platforms shipped end to end — commerce, healthcare, civic and streaming surfaces in active use.",
-    flagship: ["faceshift", "athmotes.com"],
+    flagship: ["faceshift", "queenathmotes-webapp"],
+    image: "web-apps",
+    accent: "#556b4a",
+    accentDark: "#8fa77f",
   },
   tooling: {
     label: "Workstation & Developer Tooling",
@@ -69,6 +84,9 @@ export const DOMAIN_META: Record<DomainId, DomainMeta> = {
     order: 4,
     chapter: "Local-first developer tools, orchestration daemons, and workstation utilities.",
     flagship: [],
+    image: "",
+    accent: "#2f6289",
+    accentDark: "#a3c3e2",
   },
   "agent-ops": {
     label: "Agent Operations & Automation",
@@ -76,6 +94,9 @@ export const DOMAIN_META: Record<DomainId, DomainMeta> = {
     order: 5,
     chapter: "Multi-agent operations hubs, automation planes, and autonomous pipelines.",
     flagship: [],
+    image: "",
+    accent: "#2f6289",
+    accentDark: "#a3c3e2",
   },
   other: {
     label: "Other Systems",
@@ -83,6 +104,9 @@ export const DOMAIN_META: Record<DomainId, DomainMeta> = {
     order: 99,
     chapter: "Additional verified systems.",
     flagship: [],
+    image: "",
+    accent: "#2f6289",
+    accentDark: "#a3c3e2",
   },
 };
 

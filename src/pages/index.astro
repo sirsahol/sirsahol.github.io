@@ -3,6 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import SystemsTopography from "../components/SystemsTopography.astro";
 import ContactInlet from "../components/ContactInlet.astro";
 import FloatingContactDock from "../components/FloatingContactDock.astro";
+import ChapterSpread from "../components/ChapterSpread.astro";
 import { getChapters, TOTAL_SYSTEMS } from "../data/taxonomy";
 
 const chapters = getChapters();
@@ -33,20 +34,20 @@ const anchorFor = (id: string) => id; // edge-ml | infrastructure | web-apps
         </div>
       </div>
 
-      <!-- Hero art (dual-theme editorial wash) -->
+      <!-- Hero art (dual-theme editorial wash, arch-masked for a window/"look-through" feel) -->
       <div class="lg:col-span-5 flex justify-center lg:justify-end">
-        <div class="w-full max-w-lg lg:max-w-none">
+        <div class="hero-frame w-full max-w-md lg:max-w-none">
           <img
             src="/images/hero-editorial-wash.webp"
             alt="Saheed Olaide — literary ink and watercolor portrait (light theme)"
-            class="w-full h-auto object-cover block dark:hidden [mask-image:radial-gradient(ellipse_at_center,black_60%,transparent_98%)] [-webkit-mask-image:radial-gradient(ellipse_at_center,black_60%,transparent_98%)]"
+            class="w-full h-auto object-cover block dark:hidden"
             loading="eager"
             decoding="async"
           />
           <img
             src="/images/hero-editorial-wash-dark.webp"
             alt="Saheed Olaide — luminous chalk and watercolor constellation portrait (dark theme)"
-            class="w-full h-auto object-cover hidden dark:block [mask-image:radial-gradient(ellipse_at_center,black_60%,transparent_98%)] [-webkit-mask-image:radial-gradient(ellipse_at_center,black_60%,transparent_98%)]"
+            class="w-full h-auto object-cover hidden dark:block"
             loading="eager"
             decoding="async"
           />
@@ -69,47 +70,22 @@ const anchorFor = (id: string) => id; // edge-ml | infrastructure | web-apps
       </a>
     </div>
 
-    <div class="space-y-16 sm:space-y-20">
+    <div>
       {chapters.map((chapter, i) => (
-        <article class="reveal grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-start">
-          <!-- Chapter label column -->
-          <div class="lg:col-span-4 space-y-2">
-            <p class="eyebrow">Chapter {ordinals[i] ?? i + 1}</p>
-            <h3 class="font-display text-2xl sm:text-3xl font-semibold leading-tight tracking-tight" style="color: var(--ink);">
-              <a href={`/systems#${anchorFor(chapter.id)}`} class="transition-colors hover:opacity-70">
-                {chapter.meta.label}
-              </a>
-            </h3>
-            <p class="text-sm" style="color: var(--ink-faint);">{chapter.count} systems</p>
-          </div>
-
-          <!-- Chapter body column -->
-          <div class="lg:col-span-8 space-y-6">
-            <p class="font-display text-lg sm:text-xl leading-relaxed" style="color: var(--ink-soft);">
-              {chapter.meta.chapter}
-            </p>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-5">
-              {chapter.flagship.map((p) => (
-                <a href={`/projects/${p.slug}`} class="group block py-1">
-                  <h4 class="font-display text-lg font-semibold transition-colors group-hover:opacity-70" style="color: var(--ink);">
-                    {p.name}
-                  </h4>
-                  {p.summary && (
-                    <p class="mt-1 text-sm leading-snug" style="color: var(--ink-faint);">{p.summary}</p>
-                  )}
-                  <span class="mt-2 inline-block text-sm font-medium transition-colors group-hover:opacity-70" style="color: var(--accent);">
-                    Read spec →
-                  </span>
-                </a>
-              ))}
-            </div>
-
-            <a href={`/systems#${anchorFor(chapter.id)}`} class="inline-block text-sm font-medium underline underline-offset-4 decoration-1 transition-colors hover:opacity-70" style="text-decoration-color: var(--line-strong); color: var(--ink-soft);">
-              Explore all {chapter.count} {chapter.meta.shortLabel} systems →
-            </a>
-          </div>
-        </article>
+        <ChapterSpread
+          index={i}
+          ordinal={ordinals[i] ?? String(i + 1)}
+          label={chapter.meta.label}
+          chapter={chapter.meta.chapter}
+          anchor={anchorFor(chapter.id)}
+          image={chapter.meta.image}
+          accent={chapter.meta.accent}
+          accentDark={chapter.meta.accentDark}
+          count={chapter.count}
+          flagship={chapter.flagship}
+          reverse={i % 2 === 1}
+          featured={i === 0}
+        />
       ))}
     </div>
   </section>
@@ -119,36 +95,40 @@ const anchorFor = (id: string) => id; // edge-ml | infrastructure | web-apps
     <SystemsTopography />
   </section>
 
-  <!-- Production Reality -->
-  <section class="pb-8">
-    <div class="reveal grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-center">
-      <div class="lg:col-span-7 space-y-4">
-        <p class="eyebrow">Production Reality</p>
-        <h2 class="font-display text-2xl sm:text-3xl font-semibold tracking-tight" style="color: var(--ink);">
-          Hands-on infrastructure, not abstractions
-        </h2>
-        <p class="text-base sm:text-lg leading-relaxed max-w-2xl" style="color: var(--ink-soft);">
-          Hardware quantization benchmarks on Apple Silicon unified memory, point-to-point WireGuard
-          mesh routing, and production runtime operations — assembled and operated directly, not
-          diagrammed from a distance.
-        </p>
-      </div>
+  <!-- Production Reality — full-bleed break (breaks the container for a composed moment) -->
+  <section class="full-bleed relative my-16 sm:my-24 border-y" style="border-color: var(--line); overflow: hidden;">
+    <div class="relative w-full">
+      <img
+        src="/images/operator-clay-3d.webp"
+        alt="Hands-on systems architect assembling miniature server infrastructure (light theme)"
+        class="w-full h-[clamp(320px,52vw,600px)] object-cover object-center block dark:hidden"
+        loading="lazy"
+        decoding="async"
+      />
+      <img
+        src="/images/operator-clay-3d-dark.webp"
+        alt="Hands-on systems architect assembling miniature server infrastructure in dark datacenter lighting (dark theme)"
+        class="w-full h-[clamp(320px,52vw,600px)] object-cover object-center hidden dark:block"
+        loading="lazy"
+        decoding="async"
+      />
+      <!-- Legibility scrim: near-solid paper at the text band, fading upward -->
+      <div class="absolute inset-0" style="background: linear-gradient(to top, color-mix(in srgb, var(--paper) 97%, transparent) 0%, color-mix(in srgb, var(--paper) 93%, transparent) 32%, color-mix(in srgb, var(--paper) 60%, transparent) 56%, transparent 84%);"></div>
+      <!-- Side wash to back the copy column -->
+      <div class="absolute inset-0" style="background: linear-gradient(to right, color-mix(in srgb, var(--paper) 62%, transparent) 0%, transparent 55%);"></div>
 
-      <div class="lg:col-span-5 flex items-center justify-center">
-        <img
-          src="/images/operator-clay-3d.webp"
-          alt="Hands-on systems architect assembling miniature server infrastructure (light theme)"
-          class="w-full max-w-md h-auto object-cover block dark:hidden [mask-image:radial-gradient(ellipse_at_center,black_65%,transparent_99%)] [-webkit-mask-image:radial-gradient(ellipse_at_center,black_65%,transparent_99%)]"
-          loading="lazy"
-          decoding="async"
-        />
-        <img
-          src="/images/operator-clay-3d-dark.webp"
-          alt="Hands-on systems architect assembling miniature server infrastructure in dark datacenter lighting (dark theme)"
-          class="w-full max-w-md h-auto object-cover hidden dark:block [mask-image:radial-gradient(ellipse_at_center,black_65%,transparent_99%)] [-webkit-mask-image:radial-gradient(ellipse_at_center,black_65%,transparent_99%)]"
-          loading="lazy"
-          decoding="async"
-        />
+      <div class="relative lg:absolute lg:inset-x-0 lg:bottom-0" style="background-color: var(--paper);">
+        <div class="px-6 sm:px-10 lg:px-16 xl:px-20 py-6 sm:py-8 lg:pb-12 lg:pt-0 max-w-3xl lg:bg-transparent" style="background-color: transparent;">
+          <p class="eyebrow">Production reality</p>
+          <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight leading-[1.05] mt-2" style="color: var(--ink);">
+            Hands-on infrastructure, not abstractions
+          </h2>
+          <p class="text-base sm:text-lg leading-relaxed mt-3" style="color: var(--ink-soft);">
+            Hardware quantization benchmarks on Apple Silicon unified memory, point-to-point WireGuard
+            mesh routing, and production runtime operations — assembled and operated directly, not
+            diagrammed from a distance.
+          </p>
+        </div>
       </div>
     </div>
   </section>
@@ -159,3 +139,19 @@ const anchorFor = (id: string) => id; // edge-ml | infrastructure | web-apps
   <!-- Floating Contact Dock -->
   <FloatingContactDock />
 </BaseLayout>
+
+<style>
+  /* Arch-masked hero portrait — a "window" transcription of the ink wash */
+  .hero-frame {
+    border-radius: 46% 46% 2px 2px / 34% 34% 2px 2px;
+    overflow: hidden;
+    background-color: var(--paper-sunken);
+    box-shadow: 0 22px 60px -34px rgba(31, 27, 22, 0.55);
+  }
+
+  /* Full-bleed break: escape the main container gutters */
+  .full-bleed {
+    margin-inline: calc(50% - 50vw);
+    width: 100vw;
+  }
+</style>
