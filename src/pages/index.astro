@@ -157,12 +157,15 @@ const anchorFor = (id: string) => id; // edge-ml | infrastructure | web-apps
 </BaseLayout>
 
 <style>
-  /* Arch-masked hero portrait — a "window" transcription of the ink wash */
+  /* Hero portrait — the WebP already carries its own feathered elliptical
+     alpha vignette (corners transparent, ~14% feather band), so we must NOT
+     add a second CSS mask: a border-radius arch here produced a double-masked
+     "dome" that sliced the subject and left a halo. Let the art sit on the
+     page directly — no frame bg, border or box-shadow needed. */
   .hero-frame {
-    border-radius: 46% 46% 2px 2px / 34% 34% 2px 2px;
-    overflow: hidden;
-    background-color: var(--paper-sunken);
-    box-shadow: 0 22px 60px -34px rgba(31, 27, 22, 0.55);
+    overflow: visible;
+    background: transparent;
+    box-shadow: none;
   }
 
   /* Full-bleed break: escape the main container gutters */

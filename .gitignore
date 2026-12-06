@@ -9,3 +9,6 @@ dist/
 .agent/session_skills/
 .workflow_state/
 .research_state/
+
+# CI-generated asset drift report (not source)
+/drift_report.json
