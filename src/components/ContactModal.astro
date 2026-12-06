@@ -187,6 +187,9 @@
 <script is:inline>
   // Real-time Push Notification & Serverless Relay endpoints
   // Zero private tokens or secrets stored in client-side code
+  // IIFE-scoped so this component never collides with other inline scripts
+  // (e.g. ContactInlet) when multiple components render on the same page.
+  (function () {
   const NTFY_TOPIC = "sirsahol-ops-briefs-9x7q2m";
   const SCRIPT_WEBAPP_URL = window.SCRIPT_WEBAPP_URL || "";
   const OWNER_EMAIL = "sirsahol@gmail.com";
@@ -473,4 +476,5 @@
       modalSubmitBtn.disabled = false;
     }
   });
+  })();
 </script>
