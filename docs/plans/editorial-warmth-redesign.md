@@ -1,9 +1,8 @@
 # ADR-001 — Editorial Warmth Redesign
 
-- **Status:** Proposed (Gate 1)
+- **Status:** Proposed
 - **Date:** 2026-12-06
-- **Deciders:** Saheed Olaide (owner), OpenCode agent
-- **Protocols engaged:** `visual-engine-protocol`, `ux-design-protocol`, `workflow-orchestration`, `brainstorming-protocol`, `grill-me`, `engineering-canon`, `admin-scaffold-protocol` (scaffolding), `skill-navigator`, `local-ai-coprocessor`, `station`.
+- **Deciders:** Site Maintainer
 
 ## Context
 
@@ -12,8 +11,7 @@ sits on top of a *console-like spec sheet* body — monospace on every label, on
 eyebrow→bold-h2→gray-paragraph→"→"-link grammar ~7×, flat zinc palette, single sky accent,
 pulsing dots, and high prose density. The body contradicts the art.
 
-Additionally, the site is auto-fed from `~/professional-records` via
-`pnpm sync:records → src/data/records-summary.json`, but the front-end currently **hardcodes**
+Additionally, the site is auto-fed via `pnpm sync:records` into `src/data/records-summary.json`, but the front-end currently **hardcodes**
 domains, counts, and name-drop prose, so upstream changes do not flow into the narrative.
 
 ## Decision
@@ -35,19 +33,19 @@ Adopt an **Editorial Warmth** identity and make the home page a **data-driven, l
    - Reads `record.domain` **first if present** (future SOT schema), else a slug→domain override map, else **"Other Systems"**.
    - Derives counts, titles, one-line summaries, and first verified claim from `records-summary.json`.
    - Zero SOT changes now; auto-upgrades later (see §SOT alignment).
-6. **Imagery:** Reuse existing hero (light/dark editorial-wash) + `operator-clay-3d` panel; optional local-MLX accents
-   via `visual-engine-mcp` (Gemini cloud only if needed). All self-hosted.
+6. **Imagery:** Reuse existing hero (light/dark editorial-wash) + `operator-clay-3d` panel; optional generated editorial accents
+   via the configured asset pipeline. All self-hosted.
 
-## SOT alignment (future-proofing, NOT in this pass)
+## Upstream alignment (future-proofing, NOT in this pass)
 
-`parse_cgd_metadata()` forwards a fixed whitelist, so a bare `domain:` field is ignored today. To upgrade later:
-1. Add `domain: edge-ml|infrastructure|web-apps` to each `.cgd.md` frontmatter (additive; validator tolerant of extra keys).
-2. Add to `parse_cgd_metadata()`:
+The upstream metadata parser forwards a fixed whitelist, so a bare `domain:` field is ignored today. To upgrade later:
+1. Add `domain: edge-ml|infrastructure|web-apps` to each record frontmatter (additive; validator tolerant of extra keys).
+2. Forward `domain` in the metadata parser:
    ```python
    m = re.search(r"^domain\s*:\s*(.+)$", fm_text, re.MULTILINE)
    if m: meta["domain"] = m.group(1).strip()
    ```
-3. `--rehash && --check`, then re-export. Site flips to SOT-driven taxonomy with **no site change** (adapter already reads `domain`).
+3. Rehash, validate, and re-export. Site flips to upstream-driven taxonomy with **no site change** (adapter already reads `domain`).
 
 ## Consequences
 
@@ -72,7 +70,7 @@ Adopt an **Editorial Warmth** identity and make the home page a **data-driven, l
 | `src/pages/projects/[slug].astro` | token restyle (serif headings via prose) |
 | `src/pages/meet.astro` | token restyle |
 
-## Verification (Gate 3)
+## Verification
 
 - `pnpm build` → exit 0, all pages.
 - Contrast check AA/AAA both themes (body ≥4.5:1, large ≥3:1, UI ≥3:1).
@@ -84,5 +82,4 @@ Adopt an **Editorial Warmth** identity and make the home page a **data-driven, l
 
 ## Process
 
-Local preview only this pass. Deployment remains via GitHub Actions `main` (no local CLI deploy). Gates:
-Define (this ADR) → Plan approval → Build (branch) → Verify → Review → Ship.
+Local preview only this pass. Deployment remains via GitHub Actions `main` (no local CLI deploy).
