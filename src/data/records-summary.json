@@ -1,6 +1,6 @@
 {
   "repository": "sirsahol/professional-records",
-  "generated_at": "2026-12-06T14:46:44.795914+00:00",
+  "generated_at": "2026-12-13T20:39:16.035536+00:00",
   "target_destination": "personal_site",
   "projects_count": 16,
   "projects": [
@@ -363,7 +363,7 @@
           "verified": "2026-11-03"
         },
         {
-          "claim": "Published curated collection of 90+ optimized models 'MLX Models by SirSahOl \u2014 Optimized for Apple Silicon' on Hugging Face Hub",
+          "claim": "Published curated collection of 90+ optimized models 'MLX Models by SirSahOl — Optimized for Apple Silicon' on Hugging Face Hub",
           "value": "90+ model curated collection",
           "source": "Hugging Face Hub collection SirSahOl/mlx-models-by-sirsahol-optimized-for-apple-silicon and hf-registry.json",
           "verified": "2026-11-03"
@@ -736,5 +736,23 @@
         }
       ]
     }
-  ]
+  ],
+  "generated_spec_sha256": {
+    "accessphs-webapp.cgd.md": "e4dfee5136d66974d61a3bd2fa5d65d65df3455653ddebb7a6af64c2c0201971",
+    "ai-benchmark-tracker.cgd.md": "0818586e6741a71f5951853272766b777c4a496ebbeb9fecfd12812b9b5097c6",
+    "cloud-image-pipeline.cgd.md": "60797e63fbe6b0b038839a6e4bab86d37f1e701287de5e9f2f20e09aa706690b",
+    "cts-router.cgd.md": "533c53846b38447bf206e08084ee398020ce231ef98aea7666b4e1aff573a057",
+    "cts-website.cgd.md": "0e024e6b1c69a8e1c25042305aba69a0b1d87dae0c26fd8d737c5cfc615f6ab8",
+    "device-mesh.cgd.md": "74c83715eb283d3c458f35564244761144b208426def3ab457effbc5d5783ad3",
+    "faceshift.cgd.md": "342aadebb108ca0d054ab90d8ad0913dc758e884003b60f95bcf0cc231599773",
+    "mlx-foundry.cgd.md": "777a712cad29d9db24bff41d02ddd259b251134c4d170f47b4818362ce7b7f68",
+    "platform-core.cgd.md": "b14e7d8fdacad26fe9e86d4c56b83ab74467b30df4a8cbf384f4b498d2efdd11",
+    "podium-empire.cgd.md": "1f6b6dc5cfc7e8b02b9bd1cc569ef066f6700230e4830ac24f8f406b4f1748f9",
+    "queenathmotes-webapp.cgd.md": "64a07943741bcb772f7e431e8431ae566e8bf2b272b188fd9071f72fa347a232",
+    "silicon-grounder.cgd.md": "fc34f3fc98eaa613bec6339babd4512b846247271dcc69a1eb558930d21f407c",
+    "skills-mesh.cgd.md": "48556a0c924e40d97305fa9ae3970c8a4da6e7921f423788d08a4a7c6da42b2a",
+    "social-feedback-engine.cgd.md": "9294962a71f3bc41ac6b988efdbbda44e7166c50fb45c3c4099091521c4f8e3a",
+    "tyfpac-website.cgd.md": "cc64338a362abf5737c16756f373eb2aa710af090a50a2066a44cce9522b8b67",
+    "zynox.cgd.md": "cca0a4a4ae84a431eb6b5aebb5a4cbb89209271c14e8790e6baf660f85153192"
+  }
 }
