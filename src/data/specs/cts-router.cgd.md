@@ -8,7 +8,7 @@ Principal Architect and Full-Stack Implementer. Designed and developed the Next.
 
 ## Core Technical Constraints & Architectural Decisions
 
-- **Dual-Currency Billing Architecture**: Integrated regional fiat checkout via Paystack (cards, bank transfer, USSD in Nigerian Naira ₦) alongside native on-chain Bitcoin (BTC) and Litecoin (LTC) top-ups using BIP-84 native SegWit derivation (`bc1q...`, `ltc1q...`). This provides non-custodial cryptographic verification without relying on third-party crypto payment processors.
+- **Dual-Currency Billing Architecture**: Integrated regional fiat checkout via Paystack (cards, bank transfer, USSD in Nigerian Naira ) alongside native on-chain Bitcoin (BTC) and Litecoin (LTC) top-ups using BIP-84 native SegWit derivation (`bc1q...`, `ltc1q...`). This provides non-custodial cryptographic verification without relying on third-party crypto payment processors.
 - **Ephemeral-Transit Guard Pipeline**: Integrated lightweight transit guard sanitization providing prompt injection filtering and sensitive entity redaction in ephemeral memory buffers without durable disk persistence of prompt payloads.
 - **Fail-Closed Public Model Catalog**: Implemented strict catalog validation where `GET /api/v1/models` filters candidate routes against verified provider availability, approved positive pricing, and active status. Internal preview routes and administrative test endpoints are excluded by default.
 - **Modern Obsidian Visual Architecture**: Built with Next.js 16, React 19, and Tailwind CSS v4, adhering to a high-density Obsidian aesthetic (`#080D18`), noble metallic accents, responsive mobile navigation, and real-time radiometry telemetry (`/console/radiometry`).

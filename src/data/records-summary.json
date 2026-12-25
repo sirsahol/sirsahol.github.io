@@ -1,17 +1,29 @@
 {
   "repository": "sirsahol/professional-records",
-  "generated_at": "2026-12-13T20:39:16.035536+00:00",
+  "generated_at": "2026-12-25T14:07:15.118850+00:00",
   "target_destination": "personal_site",
-  "projects_count": 16,
+  "projects_count": 43,
   "projects": [
     {
       "file": "accessphs-webapp.cgd.md",
       "title": "Access PHS: African Healthcare Portal and Operations Administration",
-      "clarity-gate-version": "2.1",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
       "processed-date": "2026-11-11",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "febcad78418231d9fcec09fa044f6ac0976fcf2f74d569ac1864c5ed4e9c2570",
+      "document-sha256": "64c42564cd7786fff8e338c4ecb562de0d5a9100b8c1f437eda4065c610e2dc1",
+      "repo_dir": "accessphs-webapp",
+      "public_slug": "accessphs-webapp",
+      "slug_aliases": [],
+      "repo_archetype": "visual_web",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
       "domain": "web-apps",
       "attribution": {
         "relationship": "client_engagement",
@@ -50,13 +62,127 @@
       ]
     },
     {
+      "file": "adk-demo.cgd.md",
+      "title": "ADK Demo: Modular Multi-Agent Evaluation & A2A Coordination",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-03",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "a3684d0f77dff7fde6964cab1c1bc3fac801024a51f9c002bfacb891af26ff3b",
+      "repo_dir": "adk-demo",
+      "public_slug": "adk-demo",
+      "slug_aliases": [],
+      "repo_archetype": "cli_lib",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "agent-ops",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "personal_sole_author",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "adk-demo evaluates Google ADK modular multi-agent system across A2A protocol and MCP tools",
+          "value": "Google ADK + A2A + MCP testbed",
+          "source": "adk-demo README.md",
+          "verified": "2026-11-03"
+        },
+        {
+          "claim": "adk-demo deploys 8 domain-specific cluster agents behind an intelligent coordinator",
+          "value": "8 domain cluster agents",
+          "source": "adk-demo architecture docs",
+          "verified": "2026-11-03"
+        },
+        {
+          "claim": "adk-demo maintains persistent data structure protocol graph at commit bcb4002",
+          "value": "Commit bcb4002 DSP sync",
+          "source": "adk-demo git log",
+          "verified": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "file": "aesthetic-engine.cgd.md",
+      "title": "AestheticEngine: Architectural Case Study",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-27",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "41beeeb4e1acb92e88fb74cce4e647f82be7cbcccdbda4d6076d6aa53dfa21bb",
+      "repo_dir": "aesthetic-engine",
+      "public_slug": "aesthetic-engine",
+      "slug_aliases": [],
+      "repo_archetype": "cli_lib",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "tooling",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "personal_sole_author",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "aesthetic-engine provides > deterministic pure css 3d solid geometry generator, 7 curated visual aesthetic preset engines, asset post-processing pipeline, and native model context protocol (mcp) server.",
+          "value": "Python 3 Architecture",
+          "source": "aesthetic-engine README.md",
+          "verified": "2026-11-11"
+        }
+      ]
+    },
+    {
       "file": "ai-benchmark-tracker.cgd.md",
       "title": "AI Benchmark Tracker: Longitudinal Frontier Model Evaluation Engine",
-      "clarity-gate-version": "2.1",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
       "processed-date": "2026-11-09",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "9a72b5da0065fd2a6c8d2257b6ffc5b4782c09bc43f3b28ac62e00a0673b3023",
+      "document-sha256": "45848a75c572e318ad56bc55514c5cb79f40837261d9e159180a3095e10f69b3",
+      "repo_dir": "ai-benchmark-tracker",
+      "public_slug": "ai-benchmark-tracker",
+      "slug_aliases": [],
+      "repo_archetype": "infra_service",
+      "featured_rank": 5,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
       "domain": "edge-ml",
       "attribution": {
         "relationship": "independent_venture",
@@ -95,13 +221,133 @@
       ]
     },
     {
+      "file": "autonomous-social-bot-engine.cgd.md",
+      "title": "Autonomous Social Bot Engine: Stealth Browser Automation & CDP Routing",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-03",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "9c6d701aa70f5d8b37c7f353ed736701103223760e463950e9db6fad3a7e4b78",
+      "repo_dir": "autonomous-social-bot-engine",
+      "public_slug": "autonomous-social-bot-engine",
+      "slug_aliases": [],
+      "repo_archetype": "infra_service",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "agent-ops",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "personal_sole_author",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "autonomous-social-bot-engine provides native code-driven multi-account social orchestration on Apple Silicon",
+          "value": "Native social orchestration engine",
+          "source": "autonomous-social-bot-engine README.md",
+          "verified": "2026-11-03"
+        },
+        {
+          "claim": "autonomous-social-bot-engine integrates Incogniton CDP protocol and task-bound proxy routing",
+          "value": "Incogniton CDP + task-bound proxies",
+          "source": "autonomous-social-bot-engine docs",
+          "verified": "2026-11-03"
+        },
+        {
+          "claim": "autonomous-social-bot-engine documents GUI backends and MCP server configuration at commit d62497e",
+          "value": "Commit d62497e MCP and GUI docs",
+          "source": "autonomous-social-bot-engine git log",
+          "verified": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "file": "campaign-engine.cgd.md",
+      "title": "Campaign Engine: Architectural Case Study",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-12-14",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "720ab31709d85543292a66df42375d4a1588e10e4431c61c713961c44d9da015",
+      "repo_dir": "campaign-engine",
+      "public_slug": "campaign-engine",
+      "slug_aliases": [],
+      "repo_archetype": "infra_service",
+      "featured_rank": 6,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "agent-ops",
+      "attribution": {
+        "relationship": "venture_infrastructure",
+        "ownership": "creative_tech_studios",
+        "delivery_attribution": "principal_architect_and_implementer",
+        "maturity": "active_beta"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "campaign-engine decouples core campaign orchestration from industry verticals, ad-network quirks, AI/media execution backends, and edge attribution routing using a Ports-and-Adapters (Hexagonal) architecture.",
+          "value": "Hexagonal Ports-and-Adapters Architecture",
+          "source": "campaign-engine README.md",
+          "verified": "2026-12-14"
+        },
+        {
+          "claim": "campaign-engine records verified head commit e567cdd adding the GHCR container build workflow and updating the canonical embedding model.",
+          "value": "Commit e567cdd",
+          "source": "campaign-engine git log",
+          "verified": "2026-12-14"
+        }
+      ]
+    },
+    {
       "file": "cloud-image-pipeline.cgd.md",
       "title": "Cloud Image Pipeline: Dual-Tier Multimodal and GPU Diffusion Engine",
-      "clarity-gate-version": "2.1",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
       "processed-date": "2026-11-27",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "8b2564fb71856dfb9348dacf7c2b3b8ccac8a93c92b357075a93c0a0534fc360",
+      "document-sha256": "1db149a5dc42cae5ac4be6f8279efb93fec3a54d3e425dd2c2f345d9f308f264",
+      "repo_dir": "cloud-image-pipeline",
+      "public_slug": "cloud-image-pipeline",
+      "slug_aliases": [],
+      "repo_archetype": "infra_service",
+      "featured_rank": 8,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
       "domain": "edge-ml",
       "attribution": {
         "relationship": "independent_venture",
@@ -140,13 +386,82 @@
       ]
     },
     {
+      "file": "cts-motion.cgd.md",
+      "title": "CTS Motion Factory: Manifest-Driven Remotion Video Synthesis Engine",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-03",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "7420ece77da46d801bd80013261458cbd2d661685fd5ee5efc0015a1180a2120",
+      "repo_dir": "cts-motion",
+      "public_slug": "cts-motion",
+      "slug_aliases": [],
+      "repo_archetype": "visual_web",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "web-apps",
+      "attribution": {
+        "relationship": "venture_infrastructure",
+        "ownership": "creative_tech_studios",
+        "delivery_attribution": "principal_architect_and_implementer",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "allow",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "cts-motion provides manifest-driven Remotion motion design and programmatic video synthesis engine",
+          "value": "Manifest-driven Remotion motion engine",
+          "source": "cts-motion README.md",
+          "verified": "2026-11-03"
+        },
+        {
+          "claim": "cts-motion parameterizes brand and project visual assets as dynamic runtime variables",
+          "value": "Dynamic runtime variable asset binding",
+          "source": "cts-motion architecture docs",
+          "verified": "2026-11-03"
+        },
+        {
+          "claim": "cts-motion maintains persistent data structure protocol graph at commit 5abf8a0",
+          "value": "Commit 5abf8a0 DSP sync",
+          "source": "cts-motion git log",
+          "verified": "2026-11-03"
+        }
+      ]
+    },
+    {
       "file": "cts-router.cgd.md",
       "title": "CTS Router: Universal Model Gateway, Gated Catalog, and Dual Settlement Portal",
-      "clarity-gate-version": "2.1",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
       "processed-date": "2026-11-08",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "1a5624cf25a748ff25211c8a7fe984b40c6b174cce3f4afc4ac93472bf512759",
+      "document-sha256": "87926764f25c067c5d7577e08db5553891cc05307bf8cb0bc268d3f20bb5db6c",
+      "repo_dir": "cts-router",
+      "public_slug": "cts-router",
+      "slug_aliases": [],
+      "repo_archetype": "infra_service",
+      "featured_rank": 3,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
       "domain": "infrastructure",
       "attribution": {
         "relationship": "venture_product",
@@ -187,11 +502,26 @@
     {
       "file": "cts-website.cgd.md",
       "title": "Creative Tech Studios: Flagship Corporate Web Platform and Documentation Hub",
-      "clarity-gate-version": "2.1",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
       "processed-date": "2026-11-03",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "59e29fa623971086f3586ad1219ec6c75a65365ff56d2ac7d966fcbc6c8dfb0b",
+      "document-sha256": "b263d293d8cd3823270c361f4569fac03423b1b3ea3f1ad0492b4aa3babc5e37",
+      "repo_dir": "CTS",
+      "public_slug": "cts-website",
+      "slug_aliases": [
+        "cts"
+      ],
+      "repo_archetype": "visual_web",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite",
+        "cts-site"
+      ],
       "domain": "web-apps",
       "attribution": {
         "relationship": "venture_product",
@@ -232,11 +562,23 @@
     {
       "file": "device-mesh.cgd.md",
       "title": "Device Mesh: Provider-Independent Multi-Node Mesh, MCP SSOT, and Agent Operating System",
-      "clarity-gate-version": "2.1",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
       "processed-date": "2026-11-03",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "bd1b7a34f5c0bd9d8bd2c0f6a67c7fefde250cd12af27ed61b243fcc82ab493a",
+      "document-sha256": "3f2991ef14312cd292688324a61e70360af80fe31eb0956316a7b58e07be12f4",
+      "repo_dir": "device-mesh",
+      "public_slug": "device-mesh",
+      "slug_aliases": [],
+      "repo_archetype": "infra_service",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
       "domain": "infrastructure",
       "attribution": {
         "relationship": "internal_tooling",
@@ -277,11 +619,23 @@
     {
       "file": "faceshift.cgd.md",
       "title": "StreamPersona: High-Precision Real-Time Identity Transformation Suite",
-      "clarity-gate-version": "2.1",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
       "processed-date": "2026-11-03",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "34d42b966dcd5365673f88ed7ae0e4e03de86440d9517cbc62504653a211da7d",
+      "document-sha256": "9a059557af94268acc21a826d2f356f30b5adaa81bfda96b0518b9cfb8d6aec0",
+      "repo_dir": "faceshift",
+      "public_slug": "faceshift",
+      "slug_aliases": [],
+      "repo_archetype": "visual_web",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
       "domain": "web-apps",
       "attribution": {
         "relationship": "venture_product",
@@ -320,13 +674,386 @@
       ]
     },
     {
-      "file": "mlx-foundry.cgd.md",
-      "title": "MLX Foundry: Local Apple Silicon Quantization and Benchmarking Pipeline",
-      "clarity-gate-version": "2.1",
+      "file": "go-jobs.cgd.md",
+      "title": "Go Jobs: Architectural Case Study",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-28",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "889625cc0e2eb3cc015e28e511dc848ded41c4c0a9511618573a6e5633b14deb",
+      "repo_dir": "go-jobs",
+      "public_slug": "go-jobs",
+      "slug_aliases": [],
+      "repo_archetype": "infra_service",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "infrastructure",
+      "attribution": {
+        "relationship": "venture_infrastructure",
+        "ownership": "creative_tech_studios",
+        "delivery_attribution": "principal_architect_and_implementer",
+        "maturity": "active_beta"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "go-jobs provides a shared versioned job envelope, idempotency key semantics, cost-budget metadata, retry policies, and a Driver interface with RiverDriver and SQLiteDriver implementations.",
+          "value": "Dual River/SQLite Go queue contract",
+          "source": "go-jobs README.md",
+          "verified": "2026-11-28"
+        },
+        {
+          "claim": "go-jobs records verified head commit 59ecade adding gofmt, go vet, and race test CI workflow after initialization at commit ccd5bf0.",
+          "value": "Commit 59ecade",
+          "source": "go-jobs git log",
+          "verified": "2026-11-28"
+        }
+      ]
+    },
+    {
+      "file": "gpu-worker-foundry.cgd.md",
+      "title": "GPU Worker Foundry: Architectural Case Study",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-12-16",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "de8f56d2c8115dab2ef18a6e313181e73c166af465f4902414b2c488f4683024",
+      "repo_dir": "gpu-worker-foundry",
+      "public_slug": "gpu-worker-foundry",
+      "slug_aliases": [],
+      "repo_archetype": "infra_service",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "infrastructure",
+      "attribution": {
+        "relationship": "venture_infrastructure",
+        "ownership": "creative_tech_studios",
+        "delivery_attribution": "principal_architect_and_implementer",
+        "maturity": "active_beta"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "gpu-worker-foundry provisions, tracks, and retires GPU workers for application-owned workloads with reviewed profiles, cost limits, credentials, and a lease ledger.",
+          "value": "Go GPU worker lifecycle control plane",
+          "source": "gpu-worker-foundry README.md",
+          "verified": "2026-12-16"
+        },
+        {
+          "claim": "gpu-worker-foundry records verified head commit 9c2e8d6 on branch feat/scoped-audit-retention following GCP control VM configuration commits 5c1c111 and 3958af9.",
+          "value": "Commit 9c2e8d6",
+          "source": "gpu-worker-foundry git log",
+          "verified": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "file": "hermes-hive.cgd.md",
+      "title": "Hermes Hive: Multi-Worker Agent Operations Hub and Discord C2 Plane",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-03",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "a0a2ecac32f1362e2c665a585503cf9791c84d793c5882b5211778b5d0f4d850",
+      "repo_dir": "hermes-hive",
+      "public_slug": "hermes-hive",
+      "slug_aliases": [],
+      "repo_archetype": "infra_service",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "agent-ops",
+      "attribution": {
+        "relationship": "venture_infrastructure",
+        "ownership": "creative_tech_studios",
+        "delivery_attribution": "principal_architect_and_implementer",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "allow",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "hermes-hive provides operational hub and capability tracking for platform-core agent workers",
+          "value": "Agent worker operations hub",
+          "source": "hermes-hive README.md",
+          "verified": "2026-11-03"
+        },
+        {
+          "claim": "hermes-hive coordinates Discord C2 command dispatch and agent telemetry logging",
+          "value": "Discord C2 + telemetry logging",
+          "source": "hermes-hive architecture docs",
+          "verified": "2026-11-03"
+        },
+        {
+          "claim": "hermes-hive synchronizes persistent data structure protocol graph at commit 8f99149",
+          "value": "Commit 8f99149 DSP sync",
+          "source": "hermes-hive git log",
+          "verified": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "file": "imkerhubs-webapp-mvp.cgd.md",
+      "title": "Imkerhubs: B2B Wholesale Marketplace and Supplier Portal MVP",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-03",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "fc873bdd75093ffb87314210bcab33a63c556179c6998634ca0239107f573b6c",
+      "repo_dir": "imkerhubs-webapp-mvp",
+      "public_slug": "imkerhubs-webapp-mvp",
+      "slug_aliases": [],
+      "repo_archetype": "visual_web",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "web-apps",
+      "attribution": {
+        "relationship": "client_engagement",
+        "ownership": "client_partner",
+        "delivery_attribution": "principal_architect_and_implementer",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "imkerhubs-webapp-mvp provides B2B wholesale marketplace interface built with Next.js 16 and React 19",
+          "value": "Next.js 16 + React 19 B2B MVP",
+          "source": "Imkerhubs-webapp-mvp package.json",
+          "verified": "2026-11-03"
+        },
+        {
+          "claim": "imkerhubs-webapp-mvp incorporates Radix UI accessible primitives and Hook Form validation resolvers",
+          "value": "Radix UI primitives + Hook Form",
+          "source": "Imkerhubs package.json dependencies",
+          "verified": "2026-11-03"
+        },
+        {
+          "claim": "imkerhubs-webapp-mvp pins package management to pnpm with verified testing library suites at commit b661daf",
+          "value": "Commit b661daf pnpm and testing setup",
+          "source": "Imkerhubs git log",
+          "verified": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "file": "inbound-new-mirror.cgd.md",
+      "title": "Inbound.new Static Mirror: Architectural Case Study",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-12-16",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "a065c54c840b47f5d92fa24aa91be0ffe6b63eab12c65ab5c0d2ba7b3d662455",
+      "repo_dir": "inbound-new-mirror",
+      "public_slug": "inbound-new-mirror",
+      "slug_aliases": [],
+      "repo_archetype": "infra_service",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "web-apps",
+      "attribution": {
+        "relationship": "internal_infrastructure",
+        "ownership": "personal",
+        "delivery_attribution": "personal_sole_author",
+        "maturity": "internal_prototype"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "inbound-new-mirror maintains a private static web mirror normalized for loopback preview with tracker neutralization, noindex enforcement, and a fail-closed verification pipeline.",
+          "value": "Private static mirror + Python pipeline",
+          "source": "inbound-new-mirror README.md",
+          "verified": "2026-12-16"
+        },
+        {
+          "claim": "inbound-new-mirror records verified head commit f03d925 following fail-closed mirror pipeline and expanded tracker policy commit 75911f5.",
+          "value": "Commit f03d925",
+          "source": "inbound-new-mirror git log",
+          "verified": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "file": "mcp-envoy.cgd.md",
+      "title": "mcp-envoy: Architectural Case Study",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
       "processed-date": "2026-11-27",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "f83959cf44ae0bb82a27b64d9af1b74b2c880c141a8b91b48dbae7045f596d8f",
+      "document-sha256": "6950e425add1c1e3a69999724d0e545a37ce9fc66b74677116fc17bb8a6d5236",
+      "repo_dir": "mcp-envoy",
+      "public_slug": "mcp-envoy",
+      "slug_aliases": [],
+      "repo_archetype": "infra_service",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "tooling",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "personal_sole_author",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "mcp-envoy provides mcp-envoy is a blazing-fast, zero-dependency rust synchronizer and system daemon for model context protocol (mcp) registries. it provides an authoritative bridge between a central single source of truth (ssot) registr...",
+          "value": "Rust Architecture",
+          "source": "mcp-envoy README.md",
+          "verified": "2026-11-11"
+        }
+      ]
+    },
+    {
+      "file": "meshwire.cgd.md",
+      "title": "MeshWire: Architectural Case Study",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-27",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "5107d36107f056ac67f48bc02cc019e385132282afcf350910371cd1b1d37e00",
+      "repo_dir": "meshwire",
+      "public_slug": "meshwire",
+      "slug_aliases": [],
+      "repo_archetype": "infra_service",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "tooling",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "personal_sole_author",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "meshwire provides autonomous layer-7 (l7) agent traffic observability daemon, disk-backed api mocking gateway, host firewall auditing, and native model context protocol (mcp) server on macos.",
+          "value": "Python 3 Architecture",
+          "source": "meshwire README.md",
+          "verified": "2026-11-11"
+        }
+      ]
+    },
+    {
+      "file": "mlx-foundry.cgd.md",
+      "title": "MLX Foundry: Local Apple Silicon Quantization and Benchmarking Pipeline",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-27",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "379bbd4423f1bcc812b4a8d1c7e1ad8563b994b5f7a008fa344e4e29cfd5b7da",
+      "repo_dir": "mlx-foundry",
+      "public_slug": "mlx-foundry",
+      "slug_aliases": [],
+      "repo_archetype": "cli_lib",
+      "featured_rank": 1,
+      "hubs": {
+        "pypi": "mlx-foundry",
+        "github": "SirSahOl/mlx-foundry",
+        "hf": "SirSahOl"
+      },
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
       "domain": "edge-ml",
       "attribution": {
         "relationship": "independent_venture",
@@ -363,7 +1090,7 @@
           "verified": "2026-11-03"
         },
         {
-          "claim": "Published curated collection of 90+ optimized models 'MLX Models by SirSahOl — Optimized for Apple Silicon' on Hugging Face Hub",
+          "claim": "Published curated collection of 90+ optimized models 'MLX Models by SirSahOl -- Optimized for Apple Silicon' on Hugging Face Hub",
           "value": "90+ model curated collection",
           "source": "Hugging Face Hub collection SirSahOl/mlx-models-by-sirsahol-optimized-for-apple-silicon and hf-registry.json",
           "verified": "2026-11-03"
@@ -377,13 +1104,139 @@
       ]
     },
     {
+      "file": "moremi-editorial.cgd.md",
+      "title": "Moremi Editorial: Cultural Journalism and Digital Magazine Platform",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-03",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "75e1b192dd09b46bab30abba20a45172e0007e7adba501e937083ff966a9dfb0",
+      "repo_dir": "moremi-editorial",
+      "public_slug": "moremi-editorial",
+      "slug_aliases": [],
+      "repo_archetype": "visual_web",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "web-apps",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "principal_architect_and_implementer",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "moremi-editorial provides digital magazine and cultural journalism companion platform for the Moremi marketplace",
+          "value": "Editorial companion magazine platform",
+          "source": "Moremi-editorial README.md",
+          "verified": "2026-11-03"
+        },
+        {
+          "claim": "moremi-editorial utilizes Turborepo monorepo structure with automated Prettier and ESLint quality gates",
+          "value": "Turborepo + ESLint + Prettier gates",
+          "source": "Moremi-editorial package.json",
+          "verified": "2026-11-03"
+        },
+        {
+          "claim": "moremi-editorial records persistent data structure protocol graph at commit 289e729",
+          "value": "Commit 289e729 DSP and Graphify sync",
+          "source": "Moremi-editorial git log",
+          "verified": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "file": "moremi.cgd.md",
+      "title": "Moremi: Cultural Fashion and Artisan Marketplace Monorepo",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-03",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "8ecbd5e2a98344865345d18163a87b033f72f42a5dda853bb1dcebe75fb0ffde",
+      "repo_dir": "moremi",
+      "public_slug": "moremi",
+      "slug_aliases": [],
+      "repo_archetype": "visual_web",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "web-apps",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "principal_architect_and_implementer",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "moremi marketplace monorepo integrates Next.js 15 frontend with Hono API microservices and PostgreSQL",
+          "value": "Next.js 15 + Hono + PostgreSQL",
+          "source": "Moremi README.md and package.json",
+          "verified": "2026-11-03"
+        },
+        {
+          "claim": "moremi implements Turborepo multi-package architecture isolating apps packages and backend services",
+          "value": "Turborepo multi-package isolation",
+          "source": "Moremi monorepo directory layout",
+          "verified": "2026-11-03"
+        },
+        {
+          "claim": "moremi synchronizes persistent data structure protocol and graphify AST maps at commit fae749e",
+          "value": "Commit fae749e DSP and Graphify sync",
+          "source": "Moremi git log and graphify-out",
+          "verified": "2026-11-03"
+        }
+      ]
+    },
+    {
       "file": "platform-core.cgd.md",
       "title": "Platform Core: Production Multi-Service Infrastructure and Inference Gateway",
-      "clarity-gate-version": "2.1",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
       "processed-date": "2026-11-27",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "b5196e026ff449686eec19297bf09e269101e5c9f9cf2952e1a3411e5d30842f",
+      "document-sha256": "37e2ea2fcf5a334d428ae08f4d7abe563d951393eacf9cc7e4c76129cf23beeb",
+      "repo_dir": "platform-core",
+      "public_slug": "platform-core",
+      "slug_aliases": [],
+      "repo_archetype": "infra_service",
+      "featured_rank": 2,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
       "domain": "infrastructure",
       "attribution": {
         "relationship": "venture_infrastructure",
@@ -424,11 +1277,23 @@
     {
       "file": "podium-empire.cgd.md",
       "title": "Podium Empire: Event Management and Awards Web Platform",
-      "clarity-gate-version": "2.1",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
       "processed-date": "2026-11-03",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "34bf1008b348f65fa59b920c84f0b8bdbfaa91c9d406f772aaff215ba5bafcc7",
+      "document-sha256": "c69560fe9fb3544db6898089c25e09626a5b00d58d1b5ccb81f04dc601c07cd8",
+      "repo_dir": "podium-empire",
+      "public_slug": "podium-empire",
+      "slug_aliases": [],
+      "repo_archetype": "visual_web",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
       "domain": "web-apps",
       "attribution": {
         "relationship": "client_engagement",
@@ -467,13 +1332,115 @@
       ]
     },
     {
+      "file": "polymemory.cgd.md",
+      "title": "PolyMemory: Architectural Case Study",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-27",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "ba8c01e1e594b81d2f7731f046a63948456fc20bf419d45664b7136bb50b7a97",
+      "repo_dir": "polymemory",
+      "public_slug": "polymemory",
+      "slug_aliases": [],
+      "repo_archetype": "cli_lib",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "tooling",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "personal_sole_author",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "polymemory provides ultralight cross-harness semantic memory hub, session indexer, and native model context protocol (mcp) server.",
+          "value": "Python 3 Architecture",
+          "source": "polymemory README.md",
+          "verified": "2026-11-11"
+        }
+      ]
+    },
+    {
+      "file": "prunecraft.cgd.md",
+      "title": "PruneCraft: Architectural Case Study",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-27",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "f5803d3dba04095f1d3b3c30b8efcde25215e82feaf80b494a6a8a9a2384a580",
+      "repo_dir": "prunecraft",
+      "public_slug": "prunecraft",
+      "slug_aliases": [],
+      "repo_archetype": "cli_lib",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "tooling",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "personal_sole_author",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "prunecraft provides prunecraft is a high-throughput, gated macos apfs disk storage auditor, developer tool cache pruner, large file detector, and model context protocol (mcp) server.",
+          "value": "Python 3 Architecture",
+          "source": "prunecraft README.md",
+          "verified": "2026-11-11"
+        }
+      ]
+    },
+    {
       "file": "queenathmotes-webapp.cgd.md",
       "title": "Queenathmotes: Athmotes Luxe E-Commerce Platform and Operations Portal",
-      "clarity-gate-version": "2.1",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
       "processed-date": "2026-11-11",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "f3669ccb262d72a282133c447217e95cd4a0249412037ae80a3b3dfd2397d26a",
+      "document-sha256": "b61f1d494d409b4dc9fc93d634b83fd0defc10c741f6fa9caf562dbb980b8513",
+      "repo_dir": "queenathmotes-webapp",
+      "public_slug": "queenathmotes-webapp",
+      "slug_aliases": [],
+      "repo_archetype": "visual_web",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
       "domain": "web-apps",
       "attribution": {
         "relationship": "client_engagement",
@@ -512,14 +1479,128 @@
       ]
     },
     {
-      "file": "silicon-grounder.cgd.md",
-      "title": "Silicon-Grounder: Single-Device Coexistence and macOS Visual Grounding",
-      "clarity-gate-version": "2.1",
+      "file": "remotejobng.cgd.md",
+      "title": "RemoteJobNG: Pan-African Remote Talent and Opportunity Platform",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-03",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "327294ab643dd483fc24b5e66e7850108458ece75ed8574773ded8c5371cf4c2",
+      "repo_dir": "remotejobng",
+      "public_slug": "remotejobng",
+      "slug_aliases": [],
+      "repo_archetype": "visual_web",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "web-apps",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "personal_sole_author",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "remotejobng aggregates remote employment opportunities for African and Nigerian technical professionals",
+          "value": "Remote job curation platform",
+          "source": "RemoteJobNG README.md",
+          "verified": "2026-11-03"
+        },
+        {
+          "claim": "remotejobng couples Django REST framework backend with React client application",
+          "value": "Django REST + React frontend",
+          "source": "RemoteJobNG directory layout",
+          "verified": "2026-11-03"
+        },
+        {
+          "claim": "remotejobng maintains persistent data structure protocol graph at commit 4ac2ed4",
+          "value": "Commit 4ac2ed4 DSP sync",
+          "source": "RemoteJobNG git log",
+          "verified": "2026-11-03"
+        }
+      ]
+    },
+    {
+      "file": "silicon-coprocessor.cgd.md",
+      "title": "silicon-coprocessor: Architectural Case Study",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
       "processed-date": "2026-11-27",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "7b4d6e211e187dd6df2820e82259386cf3aa498c236f1fb6f51200ba55eeb41d",
-      "domain": "edge-ml",
+      "document-sha256": "8af19e41ba11a050051499c1ca2ef18306525cd9a4cd7dab49ecf61987847a16",
+      "repo_dir": "silicon-coprocessor",
+      "public_slug": "silicon-coprocessor",
+      "slug_aliases": [],
+      "repo_archetype": "cli_lib",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "tooling",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "personal_sole_author",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "silicon-coprocessor provides zero-cloud, hardware-accelerated local inference daemon & native model context protocol (mcp) server for apple silicon.",
+          "value": "Python 3 Architecture",
+          "source": "silicon-coprocessor README.md",
+          "verified": "2026-11-11"
+        }
+      ]
+    },
+    {
+      "file": "silicon-grounder.cgd.md",
+      "title": "Silicon-Grounder: Single-Device Coexistence and macOS Visual Grounding",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-27",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "781e3e55c8c366f97d2d652bafbdff77e641d19d9ba4e67157be1b58106c702e",
+      "repo_dir": "silicon-grounder",
+      "public_slug": "silicon-grounder",
+      "slug_aliases": [],
+      "repo_archetype": "cli_lib",
+      "featured_rank": 4,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "tooling",
       "attribution": {
         "relationship": "independent_venture",
         "ownership": "personal",
@@ -557,13 +1638,70 @@
       ]
     },
     {
+      "file": "skills-cockpit.cgd.md",
+      "title": "skills-cockpit: Architectural Case Study",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-27",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "0695d52df0f6bd7b565fab5463f483456f7be58d440a56c39bcda19991edb07a",
+      "repo_dir": "skills-cockpit",
+      "public_slug": "skills-cockpit",
+      "slug_aliases": [],
+      "repo_archetype": "control_plane",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "tooling",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "personal_sole_author",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "skills-cockpit provides native macos menu bar & spotlight-style floating hud control plane for agent skills & model context protocol (mcp) servers.",
+          "value": "Python 3 Architecture",
+          "source": "skills-cockpit README.md",
+          "verified": "2026-11-11"
+        }
+      ]
+    },
+    {
       "file": "skills-mesh.cgd.md",
       "title": "Skills Mesh: Zero-Trust Skill Distribution, Verification, and Session Mount Pipeline",
-      "clarity-gate-version": "2.1",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
       "processed-date": "2026-11-03",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "46bd2684dace395d629a004e806858ce264b754ef521126d27bd9fcee844c545",
+      "document-sha256": "71c26abe837ab5dfb53391296d98b6a55cf305d97117cae434f75698a85bfac5",
+      "repo_dir": "skills-mesh",
+      "public_slug": "skills-mesh",
+      "slug_aliases": [],
+      "repo_archetype": "control_plane",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
       "domain": "infrastructure",
       "attribution": {
         "relationship": "internal_tooling",
@@ -602,13 +1740,71 @@
       ]
     },
     {
+      "file": "skills-pack.cgd.md",
+      "title": "skills-pack -- Multi-Harness Agent Control Plane & Skill Catalog",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-12-25",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "cc3852841739828a6c738f665fb311a5a66885d6ab9c9c1b7e7b32caf86d7db6",
+      "repo_dir": "~/.skills-ssot/skills",
+      "public_slug": "skills-pack",
+      "slug_aliases": [],
+      "repo_archetype": "control_plane",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "tooling",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "personal_sole_author",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "Central multi-harness skill catalog managing 149 packaged SKILL.md modules",
+          "value": "149 skill modules",
+          "source": "skills-pack catalog scan at commit dbf5042",
+          "verified": "2026-12-25"
+        }
+      ]
+    },
+    {
       "file": "social-feedback-engine.cgd.md",
       "title": "Social Feedback Engine: Autonomous Social Listening, Litestream Replication, and Pragmatic Extraction",
-      "clarity-gate-version": "2.1",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
       "processed-date": "2026-11-03",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "9bb0d0d75e7ee2ee89245377344feaa5d6a0c4190c293f6ca1da06eba99c3860",
+      "document-sha256": "1f7402366374d30a78a9fa2eafcb65acfabcb76e0ce20aa3a70150369107557c",
+      "repo_dir": "feedback-engine",
+      "public_slug": "social-feedback-engine",
+      "slug_aliases": [
+        "feedback-engine"
+      ],
+      "repo_archetype": "infra_service",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
       "domain": "infrastructure",
       "attribution": {
         "relationship": "venture_infrastructure",
@@ -647,13 +1843,262 @@
       ]
     },
     {
+      "file": "station-vault.cgd.md",
+      "title": "Station-Vault: Architectural Case Study",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-27",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "77c7ec77e7a3eb80b7811d1b8b39ef6e80852b92d2a95f5a9d849f53d6ed71e7",
+      "repo_dir": "station-vault",
+      "public_slug": "station-vault",
+      "slug_aliases": [],
+      "repo_archetype": "infra_service",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "tooling",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "personal_sole_author",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "station-vault provides station-vault (station-vault, alias svault) is a high-performance, zero-leakage secrets management engine and native model context protocol (mcp) server written in rust.",
+          "value": "Rust Architecture",
+          "source": "station-vault README.md",
+          "verified": "2026-11-11"
+        }
+      ]
+    },
+    {
+      "file": "station.cgd.md",
+      "title": "station: Architectural Case Study",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-27",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "52975a2ed074fce74c970ae369c48d4587586c0dd0e8fd3c4883c0265042aee9",
+      "repo_dir": "station",
+      "public_slug": "station",
+      "slug_aliases": [],
+      "repo_archetype": "control_plane",
+      "featured_rank": 7,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "tooling",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "personal_sole_author",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "station provides unified umbrella cli and developer workstation orchestrator.",
+          "value": "Rust Architecture",
+          "source": "station README.md",
+          "verified": "2026-11-11"
+        }
+      ]
+    },
+    {
+      "file": "stealwatch.cgd.md",
+      "title": "StealWatch: Architectural Case Study",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-27",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "d81b5ccd0638ad25a7614be6c099625a48141ae2ec9fa413fa50d8cb49eff1dd",
+      "repo_dir": "stealwatch",
+      "public_slug": "stealwatch",
+      "slug_aliases": [],
+      "repo_archetype": "infra_service",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "tooling",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "personal_sole_author",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "stealwatch provides non-invasive cloud contention, noisy-neighbor, cpu steal %, and acpi reboot diagnostics suite, cli, and native model context protocol (mcp) server.",
+          "value": "Python 3 Architecture",
+          "source": "stealwatch README.md",
+          "verified": "2026-11-11"
+        }
+      ]
+    },
+    {
+      "file": "subnet-agent.cgd.md",
+      "title": "Subnet Agent: Architectural Case Study",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-27",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "e7339d220fc4866cacf66a50279e18172246f5216f59765b44ab8daa94c13a60",
+      "repo_dir": "subnet-agent",
+      "public_slug": "subnet-agent",
+      "slug_aliases": [],
+      "repo_archetype": "infra_service",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "tooling",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "personal_sole_author",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "subnet-agent provides subnet-agent is an autonomous edge execution and cryptographic task ledger daemon designed for distributed compute subnets. it provides cryptographic task lease verification, content-addressed artifact persistence, an...",
+          "value": "Python 3 Architecture",
+          "source": "subnet-agent README.md",
+          "verified": "2026-11-11"
+        }
+      ]
+    },
+    {
+      "file": "text-actions.cgd.md",
+      "title": "TextActions: Modular Cross-Platform Text Transformation & Voice Actions",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-27",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "cf9dba853f74835061fd6dc69c697a2d0a55cf2389b4bed6fb25ddfce67f93b2",
+      "repo_dir": "text-actions",
+      "public_slug": "text-actions",
+      "slug_aliases": [],
+      "repo_archetype": "cli_lib",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "tooling",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "personal_sole_author",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "text-actions delivers modular cross-platform text transformation and voice action system",
+          "value": "Modular text transformation engine",
+          "source": "text-actions README.md",
+          "verified": "2026-11-03"
+        },
+        {
+          "claim": "text-actions implements Python packaging with setuptools build backend",
+          "value": "setuptools pyproject.toml packaging",
+          "source": "text-actions pyproject.toml",
+          "verified": "2026-11-03"
+        },
+        {
+          "claim": "text-actions eliminates memory cache deprecation warnings at commit 9c9eb33",
+          "value": "Commit 9c9eb33 memory cache fix",
+          "source": "text-actions git log",
+          "verified": "2026-11-03"
+        }
+      ]
+    },
+    {
       "file": "tyfpac-website.cgd.md",
       "title": "TYFPAC: Civic Engagement and Political Action Committee Web Platform",
-      "clarity-gate-version": "2.1",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
       "processed-date": "2026-11-11",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "babc06a68a5a1ffc6c020dfec384c17d0aa5dbf613c638724ef5aecc41b58d89",
+      "document-sha256": "e5bd3591f4c622ee345b53c7fe2ef4585f8a307b0574498096237254ec29cfac",
+      "repo_dir": "tyfpac-website",
+      "public_slug": "tyfpac-website",
+      "slug_aliases": [],
+      "repo_archetype": "visual_web",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
       "domain": "web-apps",
       "attribution": {
         "relationship": "client_engagement",
@@ -692,13 +2137,117 @@
       ]
     },
     {
+      "file": "wardstone.cgd.md",
+      "title": "wardstone: Architectural Case Study",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-27",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "1d4917f2aa9147281efc93f4b984175c959584e7b89a2bf941ec15bf1cf23e09",
+      "repo_dir": "wardstone",
+      "public_slug": "wardstone",
+      "slug_aliases": [],
+      "repo_archetype": "cli_lib",
+      "featured_rank": null,
+      "hubs": {
+        "pypi": "wardstone"
+      },
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "tooling",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "personal_sole_author",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "wardstone provides zero-dependency python shared foundation for cross-platform thermal and memory governance, cross-process single-slot coordination, litert container verification, straitjacket audit logging, finops circuit breakers, si...",
+          "value": "Python 3 Architecture",
+          "source": "wardstone README.md",
+          "verified": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "file": "workstation-archaeologist.cgd.md",
+      "title": "workstation-archaeologist: Architectural Case Study",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
+      "processed-date": "2026-11-27",
+      "clarity-status": "CLEAR",
+      "hitl-status": "REVIEWED",
+      "document-sha256": "9b3651bd1cf688a186316c802d839ce1f9d99e3efe1ce7efee20d812a9380bdf",
+      "repo_dir": "workstation-archaeologist",
+      "public_slug": "workstation-archaeologist",
+      "slug_aliases": [],
+      "repo_archetype": "cli_lib",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
+      "domain": "tooling",
+      "attribution": {
+        "relationship": "independent_venture",
+        "ownership": "personal",
+        "delivery_attribution": "personal_sole_author",
+        "maturity": "production_released"
+      },
+      "publication": {
+        "default": "deny",
+        "destinations": {
+          "personal_site": "allow",
+          "github_profile": "allow",
+          "cts_marketing": "deny",
+          "cv_export": "allow"
+        }
+      },
+      "verified_claims": [
+        {
+          "claim": "workstation-archaeologist provides autonomous developer workstation discovery, stealth inspection, canon scaffolding, and non-destructive cutover engine.",
+          "value": "Python 3 Architecture",
+          "source": "workstation-archaeologist README.md",
+          "verified": "2026-11-11"
+        }
+      ]
+    },
+    {
       "file": "zynox.cgd.md",
       "title": "Zynox: Multi-Vertical Media, Cinema, and Talent Platform",
-      "clarity-gate-version": "2.1",
+      "clarity-gate-version": 2.1,
+      "schema-version": "2.2",
       "processed-date": "2026-11-22",
       "clarity-status": "CLEAR",
       "hitl-status": "REVIEWED",
-      "document-sha256": "f68e11362e7b685936f8369afeb3b70217ff63d0e6cef2cb3f4ad26286491a62",
+      "document-sha256": "1ee031651fb36ea96cff5ee1ba769d608bffdc50f894bab16494742cb956d792",
+      "repo_dir": "zynox",
+      "public_slug": "zynox",
+      "slug_aliases": [],
+      "repo_archetype": "visual_web",
+      "featured_rank": null,
+      "hubs": {},
+      "consumers": [
+        "sirsahol",
+        "sirsahol.github.io",
+        "career-suite"
+      ],
       "domain": "web-apps",
       "attribution": {
         "relationship": "independent_venture",
@@ -739,20 +2288,52 @@
   ],
   "generated_spec_sha256": {
     "accessphs-webapp.cgd.md": "e4dfee5136d66974d61a3bd2fa5d65d65df3455653ddebb7a6af64c2c0201971",
+    "adk-demo.cgd.md": "89425b8b40b28df9a9899db02e090494d208bb599e6e117a33770dc820605d5a",
+    "aesthetic-engine.cgd.md": "cc02882b49c3444181f19c7a011165980271bdac97148b3aeed2f6bb5326cfed",
     "ai-benchmark-tracker.cgd.md": "0818586e6741a71f5951853272766b777c4a496ebbeb9fecfd12812b9b5097c6",
+    "autonomous-social-bot-engine.cgd.md": "5d6f2600294d13bf4249139fa2023c2ef1cb6ed7428c360d4b0e00c9a30b6fa9",
+    "campaign-engine.cgd.md": "cdbdb795d9659e0ef817fda76ccf7eedf2162fe467f4c7c93ed6f0489b1b6b64",
     "cloud-image-pipeline.cgd.md": "60797e63fbe6b0b038839a6e4bab86d37f1e701287de5e9f2f20e09aa706690b",
-    "cts-router.cgd.md": "533c53846b38447bf206e08084ee398020ce231ef98aea7666b4e1aff573a057",
+    "cts-motion.cgd.md": "72bb6e501e3b419250441643fcd782b39ebe7e1736fa4b15882451bbdcb97fcd",
+    "cts-router.cgd.md": "554a6149739dd9abf30eb8b9a4182ea97183445a1974fdd61e82bbc1d76cc791",
     "cts-website.cgd.md": "0e024e6b1c69a8e1c25042305aba69a0b1d87dae0c26fd8d737c5cfc615f6ab8",
     "device-mesh.cgd.md": "74c83715eb283d3c458f35564244761144b208426def3ab457effbc5d5783ad3",
     "faceshift.cgd.md": "342aadebb108ca0d054ab90d8ad0913dc758e884003b60f95bcf0cc231599773",
+    "go-jobs.cgd.md": "1df73f5ca2a7588a38d421dd09e3632b95c651fe7b847d88984e76cd5aff75ee",
+    "gpu-worker-foundry.cgd.md": "e6b27c1af4ed9d3f56feea93790f2736a479ecd1ef8055f3e47955c1c355da24",
+    "hermes-hive.cgd.md": "92104347a1da18defc2f0b2f73af2016b80dd61564bf846941bfa87ee208dbb3",
+    "imkerhubs-webapp-mvp.cgd.md": "e1e372284ab9c0452b217007acc3695f23219397b1d5ebf13d1c234f7b68cfe2",
+    "inbound-new-mirror.cgd.md": "50f94bd5f3fddf29e6bb689aebea71f667e3e1e42b310634136e2d45fe0258b0",
+    "mcp-envoy.cgd.md": "7dee7425edcdc8f9858d9d546a659b9c22e4aafe4c60889aad493acecbb1b6d7",
+    "meshwire.cgd.md": "f02573c5b71a8644fea4f79778bc3ef95758b8062250fe714bab6d2d6bceaa8f",
     "mlx-foundry.cgd.md": "777a712cad29d9db24bff41d02ddd259b251134c4d170f47b4818362ce7b7f68",
+    "moremi-editorial.cgd.md": "83614d1568bf1edfd29503ae77f8f15f09e301412229ba3d3a0f933070d88595",
+    "moremi.cgd.md": "dcf27e4c179308377d2fd07c40633df0f5d5d23255042eec409ec5b880cde237",
     "platform-core.cgd.md": "b14e7d8fdacad26fe9e86d4c56b83ab74467b30df4a8cbf384f4b498d2efdd11",
     "podium-empire.cgd.md": "1f6b6dc5cfc7e8b02b9bd1cc569ef066f6700230e4830ac24f8f406b4f1748f9",
+    "polymemory.cgd.md": "c92a2bae5a8af7e771a024381436180b0fba811d9a235fcb61385c6c6b0cfbf1",
+    "prunecraft.cgd.md": "dff5c036233ea5f5638ea0638fbe596f4c6fc0af46adf39445097d4078fe29bc",
     "queenathmotes-webapp.cgd.md": "64a07943741bcb772f7e431e8431ae566e8bf2b272b188fd9071f72fa347a232",
+    "remotejobng.cgd.md": "d3f6ecfcb13e4914ea5ff0bdb47bff74805d5dc5a73277b11500af8a5cf7aef9",
+    "silicon-coprocessor.cgd.md": "bd284250cea8c794111b71c5da3a8680af150ba2b3ccb9f5b17a969b9784a50c",
     "silicon-grounder.cgd.md": "fc34f3fc98eaa613bec6339babd4512b846247271dcc69a1eb558930d21f407c",
+    "skills-cockpit.cgd.md": "e440f86bd92bc27914e869fbeccc491893a384c7db95b4105f83bbe58c08d5bc",
     "skills-mesh.cgd.md": "48556a0c924e40d97305fa9ae3970c8a4da6e7921f423788d08a4a7c6da42b2a",
+    "skills-pack.cgd.md": "8c296f57783c7d3ed6d734e8266f87a503641c2fa37c289e9b5f89c5f514d540",
     "social-feedback-engine.cgd.md": "9294962a71f3bc41ac6b988efdbbda44e7166c50fb45c3c4099091521c4f8e3a",
+    "station-vault.cgd.md": "f10946647235e20b6ec265da16538ae8983bd3abc349ce21e503b6dbe8e47522",
+    "station.cgd.md": "7fec904880b4f4b05cc7f8b77ce5346f0fe33064d97698860b89c35b09e6e18f",
+    "stealwatch.cgd.md": "9645a3d3ea20c9130a1f9d9e97dcff954d48f071c57ea6653a5de4443d2a7087",
+    "subnet-agent.cgd.md": "bae024427f4fb8ddd5508901ac76fb34fb536eab837b27527c511aa77ee1cf02",
+    "text-actions.cgd.md": "822ca5ef95899173655b3df4c6b5b45fd77d71b06bf5e8237ee9f483d7aa057a",
     "tyfpac-website.cgd.md": "cc64338a362abf5737c16756f373eb2aa710af090a50a2066a44cce9522b8b67",
+    "wardstone.cgd.md": "19e6b225ab3086655ff25a6fa2f446e3e4467113fb764c82f5c5db9601634978",
+    "workstation-archaeologist.cgd.md": "5bf9a8d851866e2ebef05f932e9f07ab2fb08d84517110fb077c8e10897d3f7b",
     "zynox.cgd.md": "cca0a4a4ae84a431eb6b5aebb5a4cbb89209271c14e8790e6baf660f85153192"
+  },
+  "hub_metrics": {
+    "huggingface_models": 95,
+    "pypi_packages": 2,
+    "github_public_repos": 4
   }
 }
