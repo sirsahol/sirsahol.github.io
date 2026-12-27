@@ -12,4 +12,4 @@ Enforces a single Driver interface across RiverDriver (PostgreSQL requiring dire
 
 ## Delivered System Topology & Technologies
 
-Go module github.com/Creative-Tech-Studios/go-jobs comprising driver.go, envelope.go, memory.go, sql_driver.go, and shared driver contract tests.
+Go module [private-module] comprising driver.go, envelope.go, memory.go, sql_driver.go, and shared driver contract tests.
