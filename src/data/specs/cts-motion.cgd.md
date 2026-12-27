@@ -8,10 +8,10 @@ Principal Systems Architect and Lead Developer. Designed the multi-brand motion 
 
 ## Core Technical Constraints & Architectural Decisions
 
-- Manifest-Driven Compositing: Video sequences, audio tracks, and typographic overlays are declared in portable JSON manifests.
-- React & Remotion Integration: Leveraged Remotion for frame-accurate React-based video composition.
-- AST Protocol Tracking: Persistent data structure protocol and Graphify graph mappings at commit 5abf8a0.
+- **Manifest-Driven Compositing**: Video sequences, audio tracks, and typographic overlays are declared in portable JSON manifests (`src/cli/render.ts`, `src/cli/deliver.ts`).
+- **Multi-Brand Composition Suite**: Completed 15 Tier-1 and Tier-2 Remotion compositions supporting multiple brand identities (including Creative Tech Studios and AccessPHS) plus a reusable embed package.
+- **AST Protocol Tracking & Compute Mirrors**: Maintains persistent Data Structure Protocol (`.dsp/`) and Graphify AST maps alongside parameterized multi-account accelerator mirror support.
 
 ## Delivered System Topology & Technologies
 
-Remotion compositions, Node.js rendering pipeline, JSON manifest loader, and persistent DSP maps.
+Remotion compositions (15 Tier-1/Tier-2 compositions), pnpm/Node.js CLI rendering and delivery pipeline, JSON manifest contract layer, embed package, and persistent DSP maps.
