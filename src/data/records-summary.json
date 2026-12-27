@@ -1,6 +1,6 @@
 {
   "repository": "sirsahol/professional-records",
-  "generated_at": "2026-12-27T14:05:49.116087+00:00",
+  "generated_at": "2026-12-27T14:07:29.760009+00:00",
   "target_destination": "personal_site",
   "projects_count": 43,
   "projects": [
@@ -1257,7 +1257,7 @@
       },
       "verified_claims": [
         {
-          "claim": "platform-core consolidates control-plane services onto a single-box VPS enclave with zero host ports published and Docker bridge isolation (172.28.0.0/16)",
+          "claim": "platform-core consolidates control-plane services onto a single-box VPS enclave with zero host ports published and Docker bridge isolation ([internal-network])",
           "value": "Single-box VPS enclave with zero host ports published",
           "source": "Creative-Tech-Studios/platform-core README.md",
           "verified": "2026-12-27"
